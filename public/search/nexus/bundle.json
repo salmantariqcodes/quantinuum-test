@@ -1,0 +1,1800 @@
+{
+  "schema_version": "2.0",
+  "subsite": "nexus",
+  "generated_at": "2026-02-18T02:19:44.106872+00:00",
+  "source_repo": "https://github.com/Quantinuum/guppy-docs.git",
+  "documents": [
+    {
+      "id": "nexus:api/api_index",
+      "title": "guppylang API",
+      "path": "https://docs.quantinuum.com/guppy/api/api_index.html",
+      "breadcrumb": "Nexus > Api > Api Index",
+      "snippet": "guppylang API. Keywords: api, decor, definit, emul, experiment, guppi, guppylang, index, indic, librari, modul, page, search, standard, tabl.",
+      "content": "api decor definit emul experiment guppi guppylang index indic librari modul page search standard tabl"
+    },
+    {
+      "id": "nexus:api/decorator",
+      "title": "<code class=\"docutils literal notranslate\"><span class=\"pre\">&#64;guppy</span></code> decorator",
+      "path": "https://docs.quantinuum.com/guppy/api/decorator.html",
+      "breadcrumb": "Nexus > Api > Decorator",
+      "snippet": "<code class=\"docutils literal notranslate\"><span class=\"pre\">&#64;guppy</span></code> decorator. Keywords: 10, 42, 43, ad, add, add_field, add_q_regist, adjoint, after, afterward, all, alloc, allow, also, an, angl, ani, annot.",
+      "content": "10 42 43 ad add add_field add_q_regist adjoint after afterward all alloc allow also an angl ani annot appli ar arbitrari argument arr1 arr2 arrai auto avoid back befor being bind bit bool builtin by call can case check circ circuit class cnot collect combin combined_new come compil comptim consid const const_var constant consum control conveni copyabl creat custom custom_guppy_decor dagger declar decor def default default_reg defin definit deleg depend determin disabl discard do doe doesn don droppabl dure each either els emul enabl entrypoint error etc even exampl execut express extra_bit extra_reg fals featur field1 field2 find first float follow foo for form frame frametyp from func function gate get get_calling_fram given guppi guppy_circ guppyfunctiondefinit guppylang ha have here"
+    },
+    {
+      "id": "nexus:api/defs",
+      "title": "Definitions",
+      "path": "https://docs.quantinuum.com/guppy/api/defs.html",
+      "breadcrumb": "Nexus > Api > Defs",
+      "snippet": "Definitions. Keywords: __call__, __eq__, __getattr__, _ty_var, abc, alloc, an, ani, arg, argument, ast, base, bool, build, builder, call, can, check.",
+      "content": "__call__ __eq__ __getattr__ _ty_var abc alloc an ani arg argument ast base bool build builder call can check class collect compil compile_entrypoint compile_funct configur declar decor def default definit detail emul emulatorbuild emulatorinst entrypoint entrypointargserror equival except execut function gener get guppi guppydefinit guppyerror guppyfunctiondefinit guppylang guppylang_intern guppytypevardefinit ha hugr if instanc int kwarg max_qubit maximum more n_qubit name need none number object one option other out packag provid qubit rais return run see selen self sequenc sim sourc span str the thi type typevar us valu variabl wrap"
+    },
+    {
+      "id": "nexus:api/emulator",
+      "title": "Emulator",
+      "path": "https://docs.quantinuum.com/guppy/api/emulator.html",
+      "breadcrumb": "Nexus > Api > Emulator",
+      "snippet": "Emulator. Keywords: 10, 1000, 42, addit, all, alloc, also, amplitud, an, ar, arbitrari, arrai, automat, backend, basi, basic, bell, both.",
+      "content": "10 1000 42 addit all alloc also amplitud an ar arbitrari arrai automat backend basi basic bell both builder builtin bundled_error_model call can cannot case chain chang circuit classic clifford coinflip_sim compil complex configur contain cx debug def default depend depolarizingerrormodel distribut document each emul emulatorbuild emulatorinst emulatorresult enabl entangl error exampl execut extract foo for from full fulli function gener get guppi guppylang ha import in includ infer instanc interfac just list mai mani measur method model n_qubit new noisi none number numpi object onc one option or outcom output over packag paramet partial_st partial_state_dict partialvector particular plugin power probabilist probabl program provid q0 q1 q2 quantum qubit quest re record remain represent request requir result return run runtim"
+    },
+    {
+      "id": "nexus:api/experimental",
+      "title": "Experimental",
+      "path": "https://docs.quantinuum.com/guppy/api/experimental.html",
+      "breadcrumb": "Nexus > Api > Experimental",
+      "snippet": "Experimental. Keywords: block, can, context, disabl, disable_experimental_featur, enabl, enable_experimental_featur, experiment, featur, guppi, guppylang, manag, none, sourc, us.",
+      "content": "block can context disabl disable_experimental_featur enabl enable_experimental_featur experiment featur guppi guppylang manag none sourc us"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.EmulatorBuilder",
+      "title": "EmulatorBuilder",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.EmulatorBuilder.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.emulatorbuilder",
+      "snippet": "EmulatorBuilder. Keywords: __delattr__, __eq__, __hash__, __init__, __repr__, __setattr__, _build_dir, _custom_arg, _interfac, _name, _planner, _progress_bar, _save_plann, _strict, _util, _verbos, addit, alloc.",
+      "content": "__delattr__ __eq__ __hash__ __init__ __repr__ __setattr__ _build_dir _custom_arg _interfac _name _planner _progress_bar _save_plann _strict _util _verbos addit alloc an ani arg argument bitcod bool build build_dir build_method builder buildplann can case choic class compil configur creat custom custom_arg customis default delattr dict directori dure emul emulatorbuild emulatorinst equival exampl execut fals file for from guppylang hash hugr implement instanc int intermedi ir kei kwarg llvm llvm_ir mai n_qubit name none number object other output overrid packag paramet pass path print process program properti quantuminterfac qubit rather repr result return rout run save see selen selene_sim self sequenc set setattr sourc specifi store str support temporari than the thi us user util valu verbos via whether which with_build_arg with_build_dir with_nam with_verbos"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.EmulatorInstance",
+      "title": "EmulatorInstance",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.EmulatorInstance.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.emulatorinstance",
+      "snippet": "EmulatorInstance. Keywords: __delattr__, __eq__, __hash__, __init__, __repr__, __setattr__, _instanc, _n_qubit, _option, across, an, ani, avail, backend, bar, begin, bool, by.",
+      "content": "__delattr__ __eq__ __hash__ __init__ __repr__ __setattr__ _instanc _n_qubit _option across an ani avail backend bar begin bool by can circuit class clifford coin coinflip coinflip_sim compil configur contain count datetim default delattr devic displai dure each emul emulatorinst emulatorresult error error_model errormodel event eventhook execut factori fals fast flip guppyfunctiondefinit guppylang hash hook idealerrormodel implement increment instanc int mean measur model more multipl n_process n_qubit name noeventhook none number offset one onli option other output parallel parallelis perform print process program progress properti quantum qubit random repeat repr result return run runtim seed seleneinst self set setattr shot shot_incr shot_offset simpleruntim simul sourc stabil stabilizer_sim statevector statevector_sim thi timedelta timeout true us valu verbos veri whether with_error_model with_event_hook with_n_process with_n_qubit"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.EmulatorResult",
+      "title": "EmulatorResult",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.EmulatorResult.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.emulatorresult",
+      "snippet": "EmulatorResult. Keywords: 01, 10, 12, __abstractmethods__, __init__, across, all, an, ani, append, ar, arg, assum, backendresult, between, bit, bitstr, bool.",
+      "content": "01 10 12 __abstractmethods__ __init__ across all an ani append ar arg assum backendresult between bit bitstr bool calcul call can cannot case chang class collat collated_count collated_shot collect contain convent convers convert correspond count counter data datavalu dict dictionari differ distribut each element emul emulatorresult enforc entir entri exampl extract fals fit flatten float for form from frozenset gener guppi guppylang have if importerror includ inner instal instanc kei least length like list look must my_reg name none nth object onli outer output over overwrit partial_st partial_state_dict partialvector pattern per present previou primit program pytket qsysresult qsysshot rais re refer regex regist register_bitstr register_count repeat repres result return run same seen shot singl size sourc state state_result str strict_length"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.PartialState",
+      "title": "PartialState",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.PartialState.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.partialstate",
+      "snippet": "PartialState. Keywords: 12, 1e, __abstractmethods__, __init__, __subclasscheck__, __subclasshook__, abc, abcmeta, abstract, after, algorithm, amplitud, an, arg, as_single_st, backend, cach, can.",
+      "content": "12 1e __abstractmethods__ __init__ __subclasscheck__ __subclasshook__ abc abcmeta abstract after algorithm amplitud an arg as_single_st backend cach can class consid custom default differ distribut each earli emul fals float frozenset gener guppylang have if in int invok issubclass it kwarg list mai normal notimpl notsinglestateerror number otherwis out outcom overrid partialst probabl properti protocol pure qubit rais represent result return should simul singl sourc specifi specified_qubit state state_distribut the thi threshold total total_qubit trace tracedst true type unspecifi us vector zero zero_threshold"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.PartialVector",
+      "title": "PartialVector",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.PartialVector.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.partialvector",
+      "snippet": "PartialVector. Keywords: 12, 1e, __abstractmethods__, __init__, __str__, __subclasscheck__, __subclasshook__, abc, abcmeta, abstract, after, algorithm, all, amplitud, ani, ar, arg, backend.",
+      "content": "12 1e __abstractmethods__ __init__ __str__ __subclasscheck__ __subclasshook__ abc abcmeta abstract after algorithm all amplitud ani ar arg backend base base_st cach can class complexflo consid custom default distribut dtype each earli emul fals float from frozenset gener guppylang if in initi int invok issubclass it list mai ndarrai none normal notimpl number otherwis out outcom over overrid partial partialvector probabl properti qubit repres represent result return self sens should simul some sourc specifi specified_qubit state state_distribut statevector str system the thi those threshold total total_qubit trace tracedst true tupl unspecifi us vector zero zero_threshold"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.QsysShot",
+      "title": "QsysShot",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.QsysShot.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.qsysshot",
+      "snippet": "QsysShot. Keywords: __abstractmethods__, __eq__, __getitem__, __hash__, __init__, __iter__, __len__, __repr__, all, append, ar, as_dict, bit, bool, class, collat, collate_tag, contain.",
+      "content": "__abstractmethods__ __eq__ __getitem__ __hash__ __init__ __iter__ __len__ __repr__ all append ar as_dict bit bool class collat collate_tag contain convert data dict dictionari duplic each emul entri exampl execut float for from frozenset guppylang index int iter kei last list none other qsysshot regist repr result return same self shot singl slice sourc str tag tag1 tag2 taggedresult to_register_bit tupl us valu where"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.TaggedResult",
+      "title": "TaggedResult",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.TaggedResult.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.taggedresult",
+      "snippet": "TaggedResult. Keywords: alia, bool, emul, float, guppylang, int, list, str, taggedresult, tupl.",
+      "content": "alia bool emul float guppylang int list str taggedresult tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.TracedState",
+      "title": "TracedState",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.TracedState.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.tracedstate",
+      "snippet": "TracedState. Keywords: __delattr__, __eq__, __hash__, __init__, __repr__, __setattr__, after, class, delattr, emul, float, from, guppylang, hash, implement, leav, mix, name.",
+      "content": "__delattr__ __eq__ __hash__ __init__ __repr__ __setattr__ after class delattr emul float from guppylang hash implement leav mix name none other out probabilist probabl qubit remain repr repres result return selenequestst self setattr singl sourc state the thi trace tracedst valu vector"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.emulator.exceptions.EmulatorError",
+      "title": "EmulatorError",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.emulator.exceptions.EmulatorError.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.emulator.exceptions.emulatorerror",
+      "snippet": "EmulatorError. Keywords: __init__, class, completed_shot, emul, emulatorerror, emulatorresult, except, fail, failed_shot_index, failing_shot, guppylang, index, int, none, properti, qsysshot, shot, sourc.",
+      "content": "__init__ class completed_shot emul emulatorerror emulatorresult except fail failed_shot_index failing_shot guppylang index int none properti qsysshot shot sourc the underlying_except"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.angles",
+      "title": "angles",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.angles.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.angles",
+      "snippet": "angles. Keywords: angl, class, dyadic, guppi, modul, ration, standard.",
+      "content": "angl class dyadic guppi modul ration standard"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.angles.angle",
+      "title": "angle",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.angles.angle.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.angles.angle",
+      "snippet": "angle. Keywords: __add__, __eq__, __float__, __hash__, __mul__, __neg__, __rmul__, __rtruediv__, __sub__, __truediv__, an, angl, ani, bool, class, complet, doe, float.",
+      "content": "__add__ __eq__ __float__ __hash__ __mul__ __neg__ __rmul__ __rtruediv__ __sub__ __truediv__ an angl ani bool class complet doe float guppylang half halfturn identifi itself modulo none not number other return rotat self sens sourc std truest turn valu wrap"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.array",
+      "title": "array",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.array.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.array",
+      "snippet": "array. Keywords: an, arrai, class, compil, constant, denot, element, fix, frozenarrai, immut, see, size, time, type, util, version.",
+      "content": "an arrai class compil constant denot element fix frozenarrai immut see size time type util version"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.array.ArrayIter",
+      "title": "ArrayIter",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.array.ArrayIter.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.array.arrayiter",
+      "snippet": "ArrayIter. Keywords: __next__, arrai, arrayit, class, guppylang, int, iter, option, over, sourc, std, tupl.",
+      "content": "__next__ arrai arrayit class guppylang int iter option over sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.array.FrozenarrayIter",
+      "title": "FrozenarrayIter",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.array.FrozenarrayIter.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.array.frozenarrayiter",
+      "snippet": "FrozenarrayIter. Keywords: __next__, arrai, class, frozenarrai, frozenarrayit, guppylang, int, iter, option, sourc, std, tupl.",
+      "content": "__next__ arrai class frozenarrai frozenarrayit guppylang int iter option sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.array.array",
+      "title": "array",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.array.array.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.array.array",
+      "snippet": "array. Keywords: 10, __getitem__, __iter__, __len__, __new__, __new_guppy__, __setitem__, _t, access, actual, after, again, allow, alreadi, also, an, ar, arg.",
+      "content": "10 __getitem__ __iter__ __len__ __new__ __new_guppy__ __setitem__ _t access actual after again allow alreadi also an ar arg arrai arrayit attempt back been bool borrow bound builtin caller case check cl class complement complementari copi copyabl dealloc do doe elem element err exampl extract fals fill fix fresh function given guppylang ha hole homogen idx if implement index inher instanc int is_borrow it iter kei known left len length list longer mai make manual measur method mutat neg new non none noth one onli oper option out own ownership panic pass previous provid put qubit rang re regular replac result return runtim see self sequenc set sinc sizedit so sourc space static std take taken the thei thi transfer tri"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.array.frozenarray",
+      "title": "frozenarray",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.array.frozenarray.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.array.frozenarray",
+      "snippet": "frozenarray. Keywords: __getitem__, __iter__, __len__, an, arrai, class, copi, creat, fix, frozenarrai, frozenarrayit, guppylang, immut, int, item, mutabl, mutable_copi, size.",
+      "content": "__getitem__ __iter__ __len__ an arrai class copi creat fix frozenarrai frozenarrayit guppylang immut int item mutabl mutable_copi size sizedit sourc static std thi"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.bool",
+      "title": "bool",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.bool.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.bool",
+      "snippet": "bool. Keywords: bool, boolean, class, oper.",
+      "content": "bool boolean class oper"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.bool.bool",
+      "title": "bool",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.bool.bool.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.bool.bool",
+      "snippet": "bool. Keywords: __and__, __bool__, __eq__, __hash__, __int__, __nat__, __ne__, __new__, __or__, __xor__, argument, bool, boolean, builtin, class, constant, constructor, convert.",
+      "content": "__and__ __bool__ __eq__ __hash__ __int__ __nat__ __ne__ __new__ __or__ __xor__ argument bool boolean builtin class constant constructor convert exactli fals guppylang ha instanc int nat none other procedur repres return self singl sourc standard static std take test the true truth two type us valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins",
+      "title": "builtins",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins",
+      "snippet": "builtins. Keywords: an, ar, avail, builtin, class, core, explicit, function, import, reexport, type, without.",
+      "content": "an ar avail builtin class core explicit function import reexport type without"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.ArrayIter",
+      "title": "ArrayIter",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.ArrayIter.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.arrayiter",
+      "snippet": "ArrayIter. Keywords: __next__, arrai, arrayit, builtin, class, guppylang, int, iter, option, over, sourc, std, tupl.",
+      "content": "__next__ arrai arrayit builtin class guppylang int iter option over sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.FrozenarrayIter",
+      "title": "FrozenarrayIter",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.FrozenarrayIter.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.frozenarrayiter",
+      "snippet": "FrozenarrayIter. Keywords: __next__, builtin, class, frozenarrai, frozenarrayit, guppylang, int, iter, option, sourc, std, tupl.",
+      "content": "__next__ builtin class frozenarrai frozenarrayit guppylang int iter option sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.Range",
+      "title": "Range",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.Range.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.range",
+      "snippet": "Range. Keywords: __iter__, __next__, builtin, class, guppylang, int, option, rang, sourc, std, step, stop, tupl.",
+      "content": "__iter__ __next__ builtin class guppylang int option rang sourc std step stop tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.abs",
+      "title": "abs",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.abs.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.abs",
+      "snippet": "abs. Keywords: ab, builtin, guppylang, sourc, std.",
+      "content": "ab builtin guppylang sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.barrier",
+      "title": "barrier",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.barrier.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.barrier",
+      "snippet": "barrier. Keywords: after, all, ar, arg, barrier, befor, builtin, complet, guarante, guppylang, none, oper, sourc, start, std.",
+      "content": "after all ar arg barrier befor builtin complet guarante guppylang none oper sourc start std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.bytecast_float_to_nat",
+      "title": "bytecast_float_to_nat",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.bytecast_float_to_nat.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.bytecast Float To Nat",
+      "snippet": "bytecast_float_to_nat. Keywords: builtin, bytecast_float_to_nat, float, guppylang, nat, sourc, std.",
+      "content": "builtin bytecast_float_to_nat float guppylang nat sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.bytecast_nat_to_float",
+      "title": "bytecast_nat_to_float",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.bytecast_nat_to_float.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.bytecast Nat To Float",
+      "snippet": "bytecast_nat_to_float. Keywords: builtin, bytecast_nat_to_float, float, guppylang, nat, sourc, std.",
+      "content": "builtin bytecast_nat_to_float float guppylang nat sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.callable",
+      "title": "callable",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.callable.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.callable",
+      "snippet": "callable. Keywords: builtin, callabl, guppylang, sourc, std.",
+      "content": "builtin callabl guppylang sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.divmod",
+      "title": "divmod",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.divmod.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.divmod",
+      "snippet": "divmod. Keywords: builtin, divmod, guppylang, sourc, std.",
+      "content": "builtin divmod guppylang sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.exit",
+      "title": "exit",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.exit.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.exit",
+      "snippet": "exit. Keywords: 1000, affect, ar, arbitrari, arg, builtin, consum, displai, exit, extra, function, given, guppylang, immedi, input, int, linear, liter.",
+      "content": "1000 affect ar arbitrari arg builtin consum displai exit extra function given guppylang immedi input int linear liter mai messag msg must never on onli program quantinuum rang report return run shot signal sourc std still str string subsequ support system the thi type us valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.frozenarray",
+      "title": "frozenarray",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.frozenarray.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.frozenarray",
+      "snippet": "frozenarray. Keywords: __getitem__, __iter__, __len__, an, arrai, builtin, class, copi, creat, fix, frozenarrai, frozenarrayit, guppylang, immut, int, item, mutabl, mutable_copi.",
+      "content": "__getitem__ __iter__ __len__ an arrai builtin class copi creat fix frozenarrai frozenarrayit guppylang immut int item mutabl mutable_copi size sizedit sourc static std thi"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.len",
+      "title": "len",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.len.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.len",
+      "snippet": "len. Keywords: builtin, guppylang, len, sourc, std.",
+      "content": "builtin guppylang len sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.mem_swap",
+      "title": "mem_swap",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.mem_swap.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.mem Swap",
+      "snippet": "mem_swap. Keywords: builtin, guppylang, mem_swap, none, sourc, std, swap, two, valu, variabl.",
+      "content": "builtin guppylang mem_swap none sourc std swap two valu variabl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.nat",
+      "title": "nat",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.nat.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.nat",
+      "snippet": "nat. Keywords: 64, __abs__, __add__, __and__, __bool__, __ceil__, __divmod__, __eq__, __float__, __floor__, __floordiv__, __ge__, __gt__, __hash__, __int__, __invert__, __le__, __lshift__.",
+      "content": "64 __abs__ __add__ __and__ __bool__ __ceil__ __divmod__ __eq__ __float__ __floor__ __floordiv__ __ge__ __gt__ __hash__ __int__ __invert__ __le__ __lshift__ __lt__ __mod__ __mul__ __nat__ __ne__ __new__ __or__ __pos__ __pow__ __radd__ __rand__ __rdivmod__ __rfloordiv__ __rlshift__ __rmod__ __rmul__ __ror__ __round__ __rpow__ __rrshift__ __rshift__ __rsub__ __rtruediv__ __rxor__ __sub__ __truediv__ __trunc__ __xor__ bit bool builtin class float guppylang int integ nat none other return self sourc static std tupl unsign valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.nothing",
+      "title": "nothing",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.nothing.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.nothing",
+      "snippet": "nothing. Keywords: builtin, construct, guppylang, noth, option, sourc, std, valu.",
+      "content": "builtin construct guppylang noth option sourc std valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.panic",
+      "title": "panic",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.panic.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.panic",
+      "snippet": "panic. Keywords: abort, affect, an, ani, arbitrari, arg, builtin, consum, displai, error, exit, extra, function, given, guppylang, immedi, input, linear.",
+      "content": "abort affect an ani arbitrari arg builtin consum displai error exit extra function given guppylang immedi input linear liter messag msg must never onli panic program return shot sourc std str string subsequ the thi throw type us valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.pow",
+      "title": "pow",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.pow.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.pow",
+      "snippet": "pow. Keywords: builtin, guppylang, pow, sourc, std.",
+      "content": "builtin guppylang pow sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.qubit",
+      "title": "qubit",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.qubit.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.qubit",
+      "snippet": "qubit. Keywords: __new__, bool, builtin, class, discard, guppylang, measur, none, project_z, qubit, sourc, static, std.",
+      "content": "__new__ bool builtin class discard guppylang measur none project_z qubit sourc static std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.result",
+      "title": "result",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.result.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.result",
+      "snippet": "result. Keywords: ar, arg, back, bool, builtin, current, execut, float, from, given, guppylang, int, list, liter, must, nat, on, pair.",
+      "content": "ar arg back bool builtin current execut float from given guppylang int list liter must nat on pair primari program quantinuum report result return shot singl sourc std str string support system tag the thi type user valu wai"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.round",
+      "title": "round",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.round.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.round",
+      "snippet": "round. Keywords: builtin, guppylang, round, sourc, std.",
+      "content": "builtin guppylang round sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.builtins.some",
+      "title": "some",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.builtins.some.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.builtins.some",
+      "snippet": "some. Keywords: builtin, construct, guppylang, option, some, sourc, std, valu.",
+      "content": "builtin construct guppylang option some sourc std valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.collections",
+      "title": "collections",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.collections.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.collections",
+      "snippet": "collections. Keywords: class, collect, function.",
+      "content": "class collect function"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.collections.PriorityQueue",
+      "title": "PriorityQueue",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.collections.PriorityQueue.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.collections.priorityqueue",
+      "snippet": "PriorityQueue. Keywords: 10, __iter__, __len__, __next__, add, advanc, all, alloc, allow, alreadi, an, ar, arrai, assum, befor, buf, buffer, can.",
+      "content": "10 __iter__ __len__ __next__ add advanc all alloc allow alreadi an ar arrai assum befor buf buffer can class collect construct copi copyabl correct current discard discard_empti droppabl element empti empty_priority_queu ensur exampl first for free from further guppylang ha hold includ index int integ invari iter its lowest max_siz maximum most must new next non none note noth number ones onli oper option order over own pair panic peek pop potenti priorit prioriti priority_queu priorityqueu push queu queue reach remov return self size some sourc specifi static std store tcopyabl thi to track tupl type underli up us valu variant without yield"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.collections.Stack",
+      "title": "Stack",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.collections.Stack.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.collections.stack",
+      "snippet": "Stack. Keywords: 10, __iter__, __len__, __next__, add, advanc, all, alloc, allow, alreadi, an, ar, arrai, assum, bottom, buf, buffer, can.",
+      "content": "10 __iter__ __len__ __next__ add advanc all alloc allow alreadi an ar arrai assum bottom buf buffer can class collect construct copi copyabl current discard discard_empti droppabl elem element empti empty_stack end ensur exampl first for free from further growabl guppylang ha hold includ index int integ invari iter its last lifo max_siz maximum most must new next non none note noth number ones onli oper option out over own panic peek pop potenti push reach remov return self size some sourc specifi stack static std store tcopyabl thi to top track tupl type underli up us valu variant without"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.collections.empty_priority_queue",
+      "title": "empty_priority_queue",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.collections.empty_priority_queue.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.collections.empty Priority Queue",
+      "snippet": "empty_priority_queue. Keywords: collect, construct, empti, empty_priority_queu, guppylang, max_siz, new, prioriti, priorityqueu, queue, sourc, std.",
+      "content": "collect construct empti empty_priority_queu guppylang max_siz new prioriti priorityqueu queue sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.collections.empty_stack",
+      "title": "empty_stack",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.collections.empty_stack.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.collections.empty Stack",
+      "snippet": "empty_stack. Keywords: collect, construct, empti, empty_stack, guppylang, max_siz, new, sourc, stack, std.",
+      "content": "collect construct empti empty_stack guppylang max_siz new sourc stack std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.debug",
+      "title": "debug",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.debug.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.debug",
+      "snippet": "debug. Keywords: debug, function, guppi, modul, standard.",
+      "content": "debug function guppi modul standard"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.debug.state_result",
+      "title": "state_result",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.debug.state_result.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.debug.state Result",
+      "snippet": "state_result. Keywords: ar, arg, correspond, debug, execut, function, given, guppylang, liter, none, onli, order, program, quantum, qubit, report, repres, result.",
+      "content": "ar arg correspond debug execut function given guppylang liter none onli order program quantum qubit report repres result simul sourc specifi state state_result std string support tag the thei thi when which whose work"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.either",
+      "title": "either",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.either.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.either",
+      "snippet": "either. Keywords: class, either, function, left, repres, right, two, type, typr, union, valu.",
+      "content": "class either function left repres right two type typr union valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.either.Either",
+      "title": "Either",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.either.Either.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.either.either",
+      "snippet": "Either. Keywords: allow, bool, class, consum, contain, droppabl, either, guppylang, is_left, is_right, left, noth, onli, oper, option, otherwis, panic, repres.",
+      "content": "allow bool class consum contain droppabl either guppylang is_left is_right left noth onli oper option otherwis panic repres return right self sourc std thi true try_into_left try_into_right type union unwrap_left unwrap_right valu variant wrap"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.either.left",
+      "title": "left",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.either.left.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.either.left",
+      "snippet": "left. Keywords: construct, either, guppylang, left, sourc, std, val, valu.",
+      "content": "construct either guppylang left sourc std val valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.either.right",
+      "title": "right",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.either.right.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.either.right",
+      "snippet": "right. Keywords: construct, either, guppylang, right, sourc, std, val, valu.",
+      "content": "construct either guppylang right sourc std val valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.err",
+      "title": "err",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.err.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.err",
+      "snippet": "err. Keywords: class, err, error, function, handl, result, type.",
+      "content": "class err error function handl result type"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.err.Result",
+      "title": "Result",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.err.Result.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.err.result",
+      "snippet": "Result. Keywords: an, bool, cast, class, consum, contain, either, err, guppylang, into_eith, is_err, is_ok, ok, panic, repres, result, return, self.",
+      "content": "an bool cast class consum contain either err guppylang into_eith is_err is_ok ok panic repres result return self sourc std true union unwrap unwrap_err valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.err.err",
+      "title": "err",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.err.err.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.err.err",
+      "snippet": "err. Keywords: an, construct, err, guppylang, result, sourc, std, valu.",
+      "content": "an construct err guppylang result sourc std valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.err.ok",
+      "title": "ok",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.err.ok.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.err.ok",
+      "snippet": "ok. Keywords: an, construct, err, guppylang, ok, result, sourc, std, val, valu.",
+      "content": "an construct err guppylang ok result sourc std val valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.futures",
+      "title": "futures",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.futures.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.futures",
+      "snippet": "futures. Keywords: class, futur.",
+      "content": "class futur"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.futures.Future",
+      "title": "Future",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.futures.Future.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.futures.future",
+      "snippet": "Future. Keywords: asynchron, class, comput, consum, copi, discard, duplic, from, futur, guppylang, none, read, sourc, std, type, valu, without.",
+      "content": "asynchron class comput consum copi discard duplic from futur guppylang none read sourc std type valu without"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.iter",
+      "title": "iter",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.iter.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.iter",
+      "snippet": "iter. Keywords: class, collect, function, iter, over, util, valu.",
+      "content": "class collect function iter over util valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.iter.SizedIter",
+      "title": "SizedIter",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.iter.SizedIter.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.iter.sizediter",
+      "snippet": "SizedIter. Keywords: __class_getitem__, __iter__, __new__, actual, an, ani, annot, around, behaviour, cast, class, classmethod, dummi, exactli, extract, guppylang, implement, incorrect.",
+      "content": "__class_getitem__ __iter__ __new__ actual an ani annot around behaviour cast class classmethod dummi exactli extract guppylang implement incorrect item iter make own promis size sizedit sourc static std themselv type undefin unwrap_it valu wrapper yield"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.iter.range",
+      "title": "range",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.iter.range.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.iter.range",
+      "snippet": "range. Keywords: an, annot, ar, arrai, behav, builtin, case, comprehens, comptim, concret, default, exampl, function, guppylang, have, if, insid, int.",
+      "content": "an annot ar arrai behav builtin case comprehens comptim concret default exampl function guppylang have if insid int integ iter known like long mai number otherwis provid python rang return sequenc size sourc start static std step stop th thei us valu where yield"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.lang",
+      "title": "lang",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.lang.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.lang",
+      "snippet": "lang. Keywords: builtin, class, keyword, lang, languag, object, provid, python.",
+      "content": "builtin class keyword lang languag object provid python"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.lang.Copy",
+      "title": "Copy",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.lang.Copy.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.lang.copy",
+      "snippet": "Copy. Keywords: __abstractmethods__, __init__, __subclasscheck__, __subclasshook__, abc, abcmeta, abstract, algorithm, arg, being, bound, cach, can, class, copi, copyabl, custom, earli.",
+      "content": "__abstractmethods__ __init__ __subclasscheck__ __subclasshook__ abc abcmeta abstract algorithm arg being bound cach can class copi copyabl custom earli fals frozenset gener guppylang if implicitli invok issubclass it kwarg lang mark normal notimpl otherwis outcom overrid paramet return should sourc std thi true type us"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.lang.Drop",
+      "title": "Drop",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.lang.Drop.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.lang.drop",
+      "snippet": "Drop. Keywords: __abstractmethods__, __init__, __subclasscheck__, __subclasshook__, abc, abcmeta, abstract, algorithm, arg, being, bound, cach, can, class, custom, drop, droppabl, earli.",
+      "content": "__abstractmethods__ __init__ __subclasscheck__ __subclasshook__ abc abcmeta abstract algorithm arg being bound cach can class custom drop droppabl earli fals frozenset gener guppylang if implicitli invok issubclass it kwarg lang mark normal notimpl otherwis outcom overrid paramet return should sourc std thi true type us"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.list",
+      "title": "list",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.list.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.list",
+      "snippet": "list. Keywords: class, experiment, list, the, type.",
+      "content": "class experiment list the type"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.list.list",
+      "title": "list",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.list.list.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.list.list",
+      "snippet": "list. Keywords: __getitem__, __iter__, __len__, __new__, __next__, __setitem__, append, class, guppylang, homogen, idx, int, item, list, mutabl, none, option, own.",
+      "content": "__getitem__ __iter__ __len__ __new__ __next__ __setitem__ append class guppylang homogen idx int item list mutabl none option own pop sequenc sourc static std tupl type valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.mem",
+      "title": "mem",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.mem.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.mem",
+      "snippet": "mem. Keywords: advanc, borrow, function, mem, ownership, usag, util.",
+      "content": "advanc borrow function mem ownership usag util"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.mem.mem_swap",
+      "title": "mem_swap",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.mem.mem_swap.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.mem.mem Swap",
+      "snippet": "mem_swap. Keywords: guppylang, mem, mem_swap, none, sourc, std, swap, two, valu, variabl.",
+      "content": "guppylang mem mem_swap none sourc std swap two valu variabl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.mem.with_owned",
+      "title": "with_owned",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.mem.with_owned.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.mem.with Owned",
+      "snippet": "with_owned. Keywords: an, anoth, argument, back, borrow, callabl, can, closur, creat, either, equival, follow, gener, guppylang, mem, new, one, oper.",
+      "content": "an anoth argument back borrow callabl can closur creat either equival follow gener guppylang mem new one oper origin out own pass place pointer pretend promot return run rust same should sourc std the thi through tupl two type val valu wa where with_own would written"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num",
+      "title": "num",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num",
+      "snippet": "num. Keywords: class, function, method, num, numer, type.",
+      "content": "class function method num numer type"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.abs",
+      "title": "abs",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.abs.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.abs",
+      "snippet": "abs. Keywords: ab, guppylang, num, sourc, std.",
+      "content": "ab guppylang num sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.bytecast_float_to_nat",
+      "title": "bytecast_float_to_nat",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.bytecast_float_to_nat.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.bytecast Float To Nat",
+      "snippet": "bytecast_float_to_nat. Keywords: bytecast_float_to_nat, float, guppylang, nat, num, sourc, std.",
+      "content": "bytecast_float_to_nat float guppylang nat num sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.bytecast_nat_to_float",
+      "title": "bytecast_nat_to_float",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.bytecast_nat_to_float.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.bytecast Nat To Float",
+      "snippet": "bytecast_nat_to_float. Keywords: bytecast_nat_to_float, float, guppylang, nat, num, sourc, std.",
+      "content": "bytecast_nat_to_float float guppylang nat num sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.divmod",
+      "title": "divmod",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.divmod.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.divmod",
+      "snippet": "divmod. Keywords: divmod, guppylang, num, sourc, std.",
+      "content": "divmod guppylang num sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.float",
+      "title": "float",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.float.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.float",
+      "snippet": "float. Keywords: __abs__, __add__, __bool__, __ceil__, __divmod__, __eq__, __float__, __floor__, __floordiv__, __ge__, __gt__, __hash__, __int__, __le__, __lt__, __mod__, __mul__, __nat__.",
+      "content": "__abs__ __add__ __bool__ __ceil__ __divmod__ __eq__ __float__ __floor__ __floordiv__ __ge__ __gt__ __hash__ __int__ __le__ __lt__ __mod__ __mul__ __nat__ __ne__ __neg__ __new__ __pos__ __pow__ __radd__ __rdivmod__ __rfloordiv__ __rmod__ __rmul__ __round__ __rpow__ __rsub__ __rtruediv__ __sub__ __truediv__ __trunc__ an bool class doubl float guppylang ieee754 int nat none num other point precis return self sourc static std tupl valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.int",
+      "title": "int",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.int.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.int",
+      "snippet": "int. Keywords: 64, __abs__, __add__, __and__, __bool__, __ceil__, __divmod__, __eq__, __float__, __floor__, __floordiv__, __ge__, __gt__, __hash__, __int__, __invert__, __le__, __lshift__.",
+      "content": "64 __abs__ __add__ __and__ __bool__ __ceil__ __divmod__ __eq__ __float__ __floor__ __floordiv__ __ge__ __gt__ __hash__ __int__ __invert__ __le__ __lshift__ __lt__ __mod__ __mul__ __nat__ __ne__ __neg__ __new__ __or__ __pos__ __pow__ __radd__ __rand__ __rdivmod__ __rfloordiv__ __rlshift__ __rmod__ __rmul__ __ror__ __round__ __rpow__ __rrshift__ __rshift__ __rsub__ __rtruediv__ __rxor__ __sub__ __truediv__ __trunc__ __xor__ bit bool class expon float guppylang int integ nat none num other return self sign sourc static std tupl valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.len",
+      "title": "len",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.len.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.len",
+      "snippet": "len. Keywords: guppylang, len, num, sourc, std.",
+      "content": "guppylang len num sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.nat",
+      "title": "nat",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.nat.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.nat",
+      "snippet": "nat. Keywords: 64, __abs__, __add__, __and__, __bool__, __ceil__, __divmod__, __eq__, __float__, __floor__, __floordiv__, __ge__, __gt__, __hash__, __int__, __invert__, __le__, __lshift__.",
+      "content": "64 __abs__ __add__ __and__ __bool__ __ceil__ __divmod__ __eq__ __float__ __floor__ __floordiv__ __ge__ __gt__ __hash__ __int__ __invert__ __le__ __lshift__ __lt__ __mod__ __mul__ __nat__ __ne__ __new__ __or__ __pos__ __pow__ __radd__ __rand__ __rdivmod__ __rfloordiv__ __rlshift__ __rmod__ __rmul__ __ror__ __round__ __rpow__ __rrshift__ __rshift__ __rsub__ __rtruediv__ __rxor__ __sub__ __truediv__ __trunc__ __xor__ bit bool class float guppylang int integ nat none num other return self sourc static std tupl unsign valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.pow",
+      "title": "pow",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.pow.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.pow",
+      "snippet": "pow. Keywords: guppylang, num, pow, sourc, std.",
+      "content": "guppylang num pow sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.num.round",
+      "title": "round",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.num.round.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.num.round",
+      "snippet": "round. Keywords: guppylang, num, round, sourc, std.",
+      "content": "guppylang num round sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.option",
+      "title": "option",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.option.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.option",
+      "snippet": "option. Keywords: class, function, option.",
+      "content": "class function option"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.option.Option",
+      "title": "Option",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.option.Option.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.option.option",
+      "snippet": "Option. Keywords: an, bool, class, consum, contain, guppylang, is_noth, is_som, none, noth, option, origin, other, panic, repres, return, self, some.",
+      "content": "an bool class consum contain guppylang is_noth is_som none noth option origin other panic repres return self some sourc std swap take true unwrap unwrap_noth valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.option.nothing",
+      "title": "nothing",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.option.nothing.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.option.nothing",
+      "snippet": "nothing. Keywords: construct, guppylang, noth, option, sourc, std, valu.",
+      "content": "construct guppylang noth option sourc std valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.option.some",
+      "title": "some",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.option.some.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.option.some",
+      "snippet": "some. Keywords: construct, guppylang, option, some, sourc, std, valu.",
+      "content": "construct guppylang option some sourc std valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.platform",
+      "title": "platform",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.platform.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.platform",
+      "snippet": "platform. Keywords: function, platform.",
+      "content": "function platform"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.platform.barrier",
+      "title": "barrier",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.platform.barrier.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.platform.barrier",
+      "snippet": "barrier. Keywords: after, all, ar, arg, barrier, befor, complet, guarante, guppylang, none, oper, platform, sourc, start, std.",
+      "content": "after all ar arg barrier befor complet guarante guppylang none oper platform sourc start std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.platform.exit",
+      "title": "exit",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.platform.exit.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.platform.exit",
+      "snippet": "exit. Keywords: 1000, affect, ar, arbitrari, arg, consum, displai, exit, extra, function, given, guppylang, immedi, input, int, linear, liter, mai.",
+      "content": "1000 affect ar arbitrari arg consum displai exit extra function given guppylang immedi input int linear liter mai messag msg must never on onli platform program quantinuum rang report return run shot signal sourc std still str string subsequ support system the thi type us valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.platform.panic",
+      "title": "panic",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.platform.panic.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.platform.panic",
+      "snippet": "panic. Keywords: abort, affect, an, ani, arbitrari, arg, consum, displai, error, exit, extra, function, given, guppylang, immedi, input, linear, liter.",
+      "content": "abort affect an ani arbitrari arg consum displai error exit extra function given guppylang immedi input linear liter messag msg must never onli panic platform program return shot sourc std str string subsequ the thi throw type us valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.platform.result",
+      "title": "result",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.platform.result.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.platform.result",
+      "snippet": "result. Keywords: ar, arg, back, bool, current, execut, float, from, given, guppylang, int, list, liter, must, nat, on, pair, platform.",
+      "content": "ar arg back bool current execut float from given guppylang int list liter must nat on pair platform primari program quantinuum report result return shot singl sourc std str string support system tag the thi type user valu wai"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem",
+      "title": "qsystem",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem",
+      "snippet": "qsystem. Keywords: class, function, qsystem.",
+      "content": "class function qsystem"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.MaybeLeaked",
+      "title": "MaybeLeaked",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.MaybeLeaked.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.maybeleaked",
+      "snippet": "MaybeLeaked. Keywords: __no_type_check__, bool, boolean, can, check, class, discard, either, guppylang, ha, have, indic, is_leak, leak, mai, maybeleak, measur, measure_leak.",
+      "content": "__no_type_check__ bool boolean can check class discard either guppylang ha have indic is_leak leak mai maybeleak measur measure_leak none noth option qsystem qubit repres result return sourc std thi to_result true us which"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional",
+      "title": "functional",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional",
+      "snippet": "functional. Keywords: ar, definit, document, for, function, gate, guppi, guppylang, mathemat, modul, nativ, oper, qsystem, same, see, standard, std, syntax.",
+      "content": "ar definit document for function gate guppi guppylang mathemat modul nativ oper qsystem same see standard std syntax these those us"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.measure",
+      "title": "measure",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.measure.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.measure",
+      "snippet": "measure. Keywords: bool, command, destruct, function, guppylang, measur, qsystem, qubit, sourc, std.",
+      "content": "bool command destruct function guppylang measur qsystem qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.measure_and_reset",
+      "title": "measure_and_reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.measure_and_reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.measure And Reset",
+      "snippet": "measure_and_reset. Keywords: bool, command, function, guppylang, measure_and_reset, qsystem, qubit, sourc, std, tupl.",
+      "content": "bool command function guppylang measure_and_reset qsystem qubit sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.phased_x",
+      "title": "phased_x",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.phased_x.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.phased X",
+      "snippet": "phased_x. Keywords: angl, angle1, angle2, command, function, gate, guppylang, phased_x, phasedx, qsystem, qubit, sourc, std.",
+      "content": "angl angle1 angle2 command function gate guppylang phased_x phasedx qsystem qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.qfree",
+      "title": "qfree",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.qfree.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.qfree",
+      "snippet": "qfree. Keywords: command, function, guppylang, none, qfree, qsystem, qubit, sourc, std.",
+      "content": "command function guppylang none qfree qsystem qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.reset",
+      "title": "reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.reset",
+      "snippet": "reset. Keywords: command, function, guppylang, qsystem, qubit, reset, sourc, std.",
+      "content": "command function guppylang qsystem qubit reset sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.rz",
+      "title": "rz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.rz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.rz",
+      "snippet": "rz. Keywords: angl, command, function, gate, guppylang, qsystem, qubit, rz, sourc, std.",
+      "content": "angl command function gate guppylang qsystem qubit rz sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.zz_max",
+      "title": "zz_max",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.zz_max.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.zz Max",
+      "snippet": "zz_max. Keywords: command, function, gate, guppylang, q1, q2, qsystem, qubit, sourc, std, tupl, zz_max, zzmax.",
+      "content": "command function gate guppylang q1 q2 qsystem qubit sourc std tupl zz_max zzmax"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.functional.zz_phase",
+      "title": "zz_phase",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.functional.zz_phase.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.functional.zz Phase",
+      "snippet": "zz_phase. Keywords: angl, command, function, gate, guppylang, q1, q2, qsystem, qubit, sourc, std, tupl, zz_phase, zzphase.",
+      "content": "angl command function gate guppylang q1 q2 qsystem qubit sourc std tupl zz_phase zzphase"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.measure",
+      "title": "measure",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.measure.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.measure",
+      "snippet": "measure. Keywords: bool, destruct, guppylang, measur, qsystem, qubit, sourc, std.",
+      "content": "bool destruct guppylang measur qsystem qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.measure_and_reset",
+      "title": "measure_and_reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.measure_and_reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.measure And Reset",
+      "snippet": "measure_and_reset. Keywords: bool, extens, from, guppylang, measure_and_reset, measurereset, oper, qsystem, qubit, sourc, std.",
+      "content": "bool extens from guppylang measure_and_reset measurereset oper qsystem qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.measure_leaked",
+      "title": "measure_leaked",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.measure_leaked.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.measure Leaked",
+      "snippet": "measure_leaked. Keywords: guppylang, maybeleak, measur, measure_leak, qsystem, qubit, result, return, sourc, std.",
+      "content": "guppylang maybeleak measur measure_leak qsystem qubit result return sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.phased_x",
+      "title": "phased_x",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.phased_x.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.phased X",
+      "snippet": "phased_x. Keywords: angl, angle1, angle2, begin, co, command, end, frac, gate, guppylang, mathrm, none, phased_x, phasedx, pmatrix, qsystem, qubit, rx.",
+      "content": "angl angle1 angle2 begin co command end frac gate guppylang mathrm none phased_x phasedx pmatrix qsystem qubit rx rz sin sourc std theta_1 theta_2"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.qfree",
+      "title": "qfree",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.qfree.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.qfree",
+      "snippet": "qfree. Keywords: guppylang, none, qfree, qsystem, qubit, sourc, std.",
+      "content": "guppylang none qfree qsystem qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.random",
+      "title": "random",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.random.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.random",
+      "snippet": "random. Keywords: class, function, random.",
+      "content": "class function random"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.random.DiscreteDistribution",
+      "title": "DiscreteDistribution",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.random.DiscreteDistribution.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.random.discretedistribution",
+      "snippet": "DiscreteDistribution. Keywords: arrai, class, discrete_n, discretedistribut, distribut, float, form, from, gener, guppylang, int, make_discrete_distribut, object, over, probabl, provid, qsystem, random.",
+      "content": "arrai class discrete_n discretedistribut distribut float form from gener guppylang int make_discrete_distribut object over probabl provid qsystem random return rng sampl set should sourc std sum thi us valu"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.random.RNG",
+      "title": "RNG",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.random.RNG.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.random.rng",
+      "snippet": "RNG. Keywords: 31, 32, __new__, advanc, algorithm, angl, arg, arrai, backtrack, backward, bit, bound, class, clifford, creat, delta, discard, element.",
+      "content": "31 32 __new__ advanc algorithm angl arg arrai backtrack backward bit bound class clifford creat delta discard element fisher float forward gener given guppylang int integ less linear move multipl need neg new none number pi place point posit possibli qsystem random random_adv random_angl random_clifford_angl random_float random_int random_int_bound randomli rang rng seed shuffl shuffle_n shuffle_t sign sourc state static std step than the upper us valu yate"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.random.make_discrete_distribution",
+      "title": "make_discrete_distribution",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.random.make_discrete_distribution.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.random.make Discrete Distribution",
+      "snippet": "make_discrete_distribution. Keywords: all, an, arrai, construct, discret, discrete_n, discretedistribut, distribut, float, given, guppylang, make_discrete_distribut, must, need, neg, non, normal, over.",
+      "content": "all an arrai construct discret discrete_n discretedistribut distribut float given guppylang make_discrete_distribut must need neg non normal over probabl qsystem random repres set sourc std the weight which zero"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.reset",
+      "title": "reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.reset",
+      "snippet": "reset. Keywords: guppylang, none, qsystem, qubit, rangl, reset, sourc, state, std.",
+      "content": "guppylang none qsystem qubit rangl reset sourc state std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.rz",
+      "title": "rz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.rz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.rz",
+      "snippet": "rz. Keywords: angl, begin, command, end, exp, frac, gate, guppylang, mathrm, none, pmatrix, qsystem, qubit, rz, sourc, std, theta.",
+      "content": "angl begin command end exp frac gate guppylang mathrm none pmatrix qsystem qubit rz sourc std theta"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.utils",
+      "title": "utils",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.utils.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.utils",
+      "snippet": "utils. Keywords: function, util.",
+      "content": "function util"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.utils.get_current_shot",
+      "title": "get_current_shot",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.utils.get_current_shot.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.utils.get Current Shot",
+      "snippet": "get_current_shot. Keywords: current, get, get_current_shot, guppylang, int, number, qsystem, shot, sourc, std, util.",
+      "content": "current get get_current_shot guppylang int number qsystem shot sourc std util"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.wasm",
+      "title": "wasm",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.wasm.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.wasm",
+      "snippet": "wasm. Keywords: function, wasm.",
+      "content": "function wasm"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.wasm.spawn_wasm_contexts",
+      "title": "spawn_wasm_contexts",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.wasm.spawn_wasm_contexts.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.wasm.spawn Wasm Contexts",
+      "snippet": "spawn_wasm_contexts. Keywords: arrai, callabl, guppylang, nat, qsystem, sourc, spawn, spawn_wasm_context, std, wasm.",
+      "content": "arrai callabl guppylang nat qsystem sourc spawn spawn_wasm_context std wasm"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.zz_max",
+      "title": "zz_max",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.zz_max.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.zz Max",
+      "snippet": "zz_max. Keywords: begin, big, case, command, end, entangl, exp, frac, gate, guppylang, mathrm, maxim, none, order, otim, pi, pmatrix, q1.",
+      "content": "begin big case command end entangl exp frac gate guppylang mathrm maxim none order otim pi pmatrix q1 q2 qsystem qubit sourc special std theta thi zz_max zz_phase zzmax"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.qsystem.zz_phase",
+      "title": "zz_phase",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.qsystem.zz_phase.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.qsystem.zz Phase",
+      "snippet": "zz_phase. Keywords: angl, begin, big, command, compil, def, end, exp, frac, gate, guppi, guppylang, mathrm, none, order, otim, phased_x, phasedx.",
+      "content": "angl begin big command compil def end exp frac gate guppi guppylang mathrm none order otim phased_x phasedx pmatrix q1 q2 qsystem qsystem_cx qubit rz sourc std theta zz_phase zzphase"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum",
+      "title": "quantum",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum",
+      "snippet": "quantum. Keywords: class, function, guppi, modul, oper, quantum, standard.",
+      "content": "class function guppi modul oper quantum standard"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.ch",
+      "title": "ch",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.ch.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.ch",
+      "snippet": "ch. Keywords: begin, ch, command, control, end, frac, gate, guppylang, mathrm, none, order, pmatrix, quantum, qubit, sourc, sqrt, std, target.",
+      "content": "begin ch command control end frac gate guppylang mathrm none order pmatrix quantum qubit sourc sqrt std target"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.crz",
+      "title": "crz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.crz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.crz",
+      "snippet": "crz. Keywords: angl, begin, command, control, crz, end, frac, gate, guppylang, mathrm, none, order, pmatrix, quantum, qubit, rz, sourc, std.",
+      "content": "angl begin command control crz end frac gate guppylang mathrm none order pmatrix quantum qubit rz sourc std target theta"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.cx",
+      "title": "cx",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.cx.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.cx",
+      "snippet": "cx. Keywords: begin, command, control, cx, end, gate, guppylang, mathrm, none, order, pmatrix, quantum, qubit, sourc, std, target.",
+      "content": "begin command control cx end gate guppylang mathrm none order pmatrix quantum qubit sourc std target"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.cy",
+      "title": "cy",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.cy.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.cy",
+      "snippet": "cy. Keywords: begin, command, control, cy, end, gate, guppylang, mathrm, none, order, pmatrix, quantum, qubit, sourc, std, target.",
+      "content": "begin command control cy end gate guppylang mathrm none order pmatrix quantum qubit sourc std target"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.cz",
+      "title": "cz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.cz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.cz",
+      "snippet": "cz. Keywords: begin, command, control, cz, end, gate, guppylang, mathrm, none, order, pmatrix, quantum, qubit, sourc, std, target.",
+      "content": "begin command control cz end gate guppylang mathrm none order pmatrix quantum qubit sourc std target"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.discard",
+      "title": "discard",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.discard.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.discard",
+      "snippet": "discard. Keywords: discard, guppylang, none, quantum, qubit, singl, sourc, std.",
+      "content": "discard guppylang none quantum qubit singl sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.discard_array",
+      "title": "discard_array",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.discard_array.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.discard Array",
+      "snippet": "discard_array. Keywords: an, arrai, discard, discard_arrai, guppylang, none, quantum, qubit, sourc, std.",
+      "content": "an arrai discard discard_arrai guppylang none quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional",
+      "title": "functional",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional",
+      "snippet": "functional. Keywords: ar, definit, document, for, function, gate, guppi, guppylang, mathemat, modul, oper, quantum, same, see, standard, std, syntax, these.",
+      "content": "ar definit document for function gate guppi guppylang mathemat modul oper quantum same see standard std syntax these those us"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.ch",
+      "title": "ch",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.ch.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.ch",
+      "snippet": "ch. Keywords: ch, command, control, function, gate, guppylang, quantum, qubit, sourc, std, target, tupl.",
+      "content": "ch command control function gate guppylang quantum qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.crz",
+      "title": "crz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.crz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.crz",
+      "snippet": "crz. Keywords: angl, command, control, crz, function, gate, guppylang, quantum, qubit, sourc, std, target, tupl.",
+      "content": "angl command control crz function gate guppylang quantum qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.cx",
+      "title": "cx",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.cx.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.cx",
+      "snippet": "cx. Keywords: command, control, cx, function, gate, guppylang, quantum, qubit, sourc, std, target, tupl.",
+      "content": "command control cx function gate guppylang quantum qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.cy",
+      "title": "cy",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.cy.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.cy",
+      "snippet": "cy. Keywords: command, control, cy, function, gate, guppylang, quantum, qubit, sourc, std, target, tupl.",
+      "content": "command control cy function gate guppylang quantum qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.cz",
+      "title": "cz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.cz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.cz",
+      "snippet": "cz. Keywords: command, control, cz, function, gate, guppylang, quantum, qubit, sourc, std, target, tupl.",
+      "content": "command control cz function gate guppylang quantum qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.h",
+      "title": "h",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.h.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.h",
+      "snippet": "h. Keywords: command, function, gate, guppylang, hadamard, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang hadamard quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.project_z",
+      "title": "project_z",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.project_z.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.project Z",
+      "snippet": "project_z. Keywords: bool, command, function, guppylang, project_z, quantum, qubit, sourc, std, tupl.",
+      "content": "bool command function guppylang project_z quantum qubit sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.reset",
+      "title": "reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.reset",
+      "snippet": "reset. Keywords: command, function, guppylang, quantum, qubit, reset, sourc, std.",
+      "content": "command function guppylang quantum qubit reset sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.rx",
+      "title": "rx",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.rx.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.rx",
+      "snippet": "rx. Keywords: angl, command, function, gate, guppylang, quantum, qubit, rx, sourc, std.",
+      "content": "angl command function gate guppylang quantum qubit rx sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.ry",
+      "title": "ry",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.ry.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.ry",
+      "snippet": "ry. Keywords: angl, command, function, gate, guppylang, quantum, qubit, ry, sourc, std.",
+      "content": "angl command function gate guppylang quantum qubit ry sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.rz",
+      "title": "rz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.rz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.rz",
+      "snippet": "rz. Keywords: angl, command, function, gate, guppylang, quantum, qubit, rz, sourc, std.",
+      "content": "angl command function gate guppylang quantum qubit rz sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.s",
+      "title": "s",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.s.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.s",
+      "snippet": "s. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.sdg",
+      "title": "sdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.sdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.sdg",
+      "snippet": "sdg. Keywords: command, function, gate, guppylang, quantum, qubit, sdg, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sdg sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.t",
+      "title": "t",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.t.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.t",
+      "snippet": "t. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.tdg",
+      "title": "tdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.tdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.tdg",
+      "snippet": "tdg. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std, tdg.",
+      "content": "command function gate guppylang quantum qubit sourc std tdg"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.toffoli",
+      "title": "toffoli",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.toffoli.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.toffoli",
+      "snippet": "toffoli. Keywords: command, control1, control2, function, gate, guppylang, quantum, qubit, sourc, std, target, toffoli, tupl.",
+      "content": "command control1 control2 function gate guppylang quantum qubit sourc std target toffoli tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.v",
+      "title": "v",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.v.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.v",
+      "snippet": "v. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.vdg",
+      "title": "vdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.vdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.vdg",
+      "snippet": "vdg. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std, vdg.",
+      "content": "command function gate guppylang quantum qubit sourc std vdg"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.x",
+      "title": "x",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.x.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.x",
+      "snippet": "x. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.y",
+      "title": "y",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.y.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.y",
+      "snippet": "y. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.functional.z",
+      "title": "z",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.functional.z.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.functional.z",
+      "snippet": "z. Keywords: command, function, gate, guppylang, quantum, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.h",
+      "title": "h",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.h.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.h",
+      "snippet": "h. Keywords: begin, command, end, frac, gate, guppylang, hadamard, mathrm, none, pmatrix, quantum, qubit, sourc, sqrt, std.",
+      "content": "begin command end frac gate guppylang hadamard mathrm none pmatrix quantum qubit sourc sqrt std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.maybe_qubit",
+      "title": "maybe_qubit",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.maybe_qubit.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.maybe Qubit",
+      "snippet": "maybe_qubit. Keywords: alloc, fail, guppylang, maybe_qubit, noth, option, quantum, qubit, return, some, sourc, std, succe, try.",
+      "content": "alloc fail guppylang maybe_qubit noth option quantum qubit return some sourc std succe try"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.measure",
+      "title": "measure",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.measure.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.measure",
+      "snippet": "measure. Keywords: bool, destruct, guppylang, measur, quantum, qubit, singl, sourc, std.",
+      "content": "bool destruct guppylang measur quantum qubit singl sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.measure_array",
+      "title": "measure_array",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.measure_array.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.measure Array",
+      "snippet": "measure_array. Keywords: an, arrai, bool, guppylang, measur, measure_arrai, quantum, qubit, return, sourc, std.",
+      "content": "an arrai bool guppylang measur measure_arrai quantum qubit return sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.project_z",
+      "title": "project_z",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.project_z.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.project Z",
+      "snippet": "project_z. Keywords: basi, bool, destruct, guppylang, measur, non, project, project_z, quantum, qubit, singl, sourc, std.",
+      "content": "basi bool destruct guppylang measur non project project_z quantum qubit singl sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.qubit",
+      "title": "qubit",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.qubit.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.qubit",
+      "snippet": "qubit. Keywords: __new__, bool, class, discard, guppylang, measur, none, project_z, quantum, qubit, sourc, static, std.",
+      "content": "__new__ bool class discard guppylang measur none project_z quantum qubit sourc static std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.reset",
+      "title": "reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.reset",
+      "snippet": "reset. Keywords: angl, guppylang, none, quantum, qubit, reset, singl, sourc, state, std.",
+      "content": "angl guppylang none quantum qubit reset singl sourc state std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.rx",
+      "title": "rx",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.rx.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.rx",
+      "snippet": "rx. Keywords: angl, begin, co, end, frac, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, rx, sin, sourc, std, theta.",
+      "content": "angl begin co end frac gate guppylang mathrm none pmatrix quantum qubit rx sin sourc std theta"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.ry",
+      "title": "ry",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.ry.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.ry",
+      "snippet": "ry. Keywords: angl, begin, co, end, frac, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, ry, sin, sourc, std, theta.",
+      "content": "angl begin co end frac gate guppylang mathrm none pmatrix quantum qubit ry sin sourc std theta"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.rz",
+      "title": "rz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.rz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.rz",
+      "snippet": "rz. Keywords: angl, begin, end, exp, frac, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, rz, sourc, std, theta.",
+      "content": "angl begin end exp frac gate guppylang mathrm none pmatrix quantum qubit rz sourc std theta"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.s",
+      "title": "s",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.s.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.s",
+      "snippet": "s. Keywords: begin, end, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sourc, std.",
+      "content": "begin end gate guppylang mathrm none pmatrix quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.sdg",
+      "title": "sdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.sdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.sdg",
+      "snippet": "sdg. Keywords: begin, dagger, end, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sdg, sourc, std.",
+      "content": "begin dagger end gate guppylang mathrm none pmatrix quantum qubit sdg sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.t",
+      "title": "t",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.t.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.t",
+      "snippet": "t. Keywords: begin, end, frac, gate, guppylang, mathrm, none, pi, pmatrix, quantum, qubit, sourc, std.",
+      "content": "begin end frac gate guppylang mathrm none pi pmatrix quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.tdg",
+      "title": "tdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.tdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.tdg",
+      "snippet": "tdg. Keywords: begin, dagger, end, frac, gate, guppylang, mathrm, none, pi, pmatrix, quantum, qubit, sourc, std, tdg.",
+      "content": "begin dagger end frac gate guppylang mathrm none pi pmatrix quantum qubit sourc std tdg"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.toffoli",
+      "title": "toffoli",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.toffoli.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.toffoli",
+      "snippet": "toffoli. Keywords: also, begin, ccx, command, control1, control2, end, gate, guppylang, known, mathrm, none, order, pmatrix, quantum, qubit, sometim, sourc.",
+      "content": "also begin ccx command control1 control2 end gate guppylang known mathrm none order pmatrix quantum qubit sometim sourc std target toffoli"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.v",
+      "title": "v",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.v.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.v",
+      "snippet": "v. Keywords: begin, end, frac, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sourc, sqrt, std.",
+      "content": "begin end frac gate guppylang mathrm none pmatrix quantum qubit sourc sqrt std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.vdg",
+      "title": "vdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.vdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.vdg",
+      "snippet": "vdg. Keywords: begin, dagger, end, frac, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sourc, sqrt, std, vdg.",
+      "content": "begin dagger end frac gate guppylang mathrm none pmatrix quantum qubit sourc sqrt std vdg"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.x",
+      "title": "x",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.x.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.x",
+      "snippet": "x. Keywords: begin, end, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sourc, std.",
+      "content": "begin end gate guppylang mathrm none pmatrix quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.y",
+      "title": "y",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.y.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.y",
+      "snippet": "y. Keywords: begin, end, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sourc, std.",
+      "content": "begin end gate guppylang mathrm none pmatrix quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum.z",
+      "title": "z",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum.z.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum.z",
+      "snippet": "z. Keywords: begin, end, gate, guppylang, mathrm, none, pmatrix, quantum, qubit, sourc, std.",
+      "content": "begin end gate guppylang mathrm none pmatrix quantum qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional",
+      "title": "quantum_functional",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional",
+      "snippet": "quantum_functional. Keywords: deprec, function, guppylang, instead, quantum, quantum_funct, std, us.",
+      "content": "deprec function guppylang instead quantum quantum_funct std us"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.ch",
+      "title": "ch",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.ch.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.ch",
+      "snippet": "ch. Keywords: ch, command, control, function, gate, guppylang, quantum_funct, qubit, sourc, std, target, tupl.",
+      "content": "ch command control function gate guppylang quantum_funct qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.crz",
+      "title": "crz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.crz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.crz",
+      "snippet": "crz. Keywords: angl, command, control, crz, function, gate, guppylang, quantum_funct, qubit, sourc, std, target, tupl.",
+      "content": "angl command control crz function gate guppylang quantum_funct qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.cx",
+      "title": "cx",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.cx.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.cx",
+      "snippet": "cx. Keywords: command, control, cx, function, gate, guppylang, quantum_funct, qubit, sourc, std, target, tupl.",
+      "content": "command control cx function gate guppylang quantum_funct qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.cy",
+      "title": "cy",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.cy.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.cy",
+      "snippet": "cy. Keywords: command, control, cy, function, gate, guppylang, quantum_funct, qubit, sourc, std, target, tupl.",
+      "content": "command control cy function gate guppylang quantum_funct qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.cz",
+      "title": "cz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.cz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.cz",
+      "snippet": "cz. Keywords: command, control, cz, function, gate, guppylang, quantum_funct, qubit, sourc, std, target, tupl.",
+      "content": "command control cz function gate guppylang quantum_funct qubit sourc std target tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.h",
+      "title": "h",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.h.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.h",
+      "snippet": "h. Keywords: command, function, gate, guppylang, hadamard, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang hadamard quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.project_z",
+      "title": "project_z",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.project_z.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.project Z",
+      "snippet": "project_z. Keywords: bool, command, function, guppylang, project_z, quantum_funct, qubit, sourc, std, tupl.",
+      "content": "bool command function guppylang project_z quantum_funct qubit sourc std tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.reset",
+      "title": "reset",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.reset.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.reset",
+      "snippet": "reset. Keywords: command, function, guppylang, quantum_funct, qubit, reset, sourc, std.",
+      "content": "command function guppylang quantum_funct qubit reset sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.rx",
+      "title": "rx",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.rx.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.rx",
+      "snippet": "rx. Keywords: angl, command, function, gate, guppylang, quantum_funct, qubit, rx, sourc, std.",
+      "content": "angl command function gate guppylang quantum_funct qubit rx sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.ry",
+      "title": "ry",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.ry.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.ry",
+      "snippet": "ry. Keywords: angl, command, function, gate, guppylang, quantum_funct, qubit, ry, sourc, std.",
+      "content": "angl command function gate guppylang quantum_funct qubit ry sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.rz",
+      "title": "rz",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.rz.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.rz",
+      "snippet": "rz. Keywords: angl, command, function, gate, guppylang, quantum_funct, qubit, rz, sourc, std.",
+      "content": "angl command function gate guppylang quantum_funct qubit rz sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.s",
+      "title": "s",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.s.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.s",
+      "snippet": "s. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.sdg",
+      "title": "sdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.sdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.sdg",
+      "snippet": "sdg. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sdg, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sdg sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.t",
+      "title": "t",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.t.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.t",
+      "snippet": "t. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.tdg",
+      "title": "tdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.tdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.tdg",
+      "snippet": "tdg. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std, tdg.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std tdg"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.toffoli",
+      "title": "toffoli",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.toffoli.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.toffoli",
+      "snippet": "toffoli. Keywords: command, control1, control2, function, gate, guppylang, quantum_funct, qubit, sourc, std, target, toffoli, tupl.",
+      "content": "command control1 control2 function gate guppylang quantum_funct qubit sourc std target toffoli tupl"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.v",
+      "title": "v",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.v.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.v",
+      "snippet": "v. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.vdg",
+      "title": "vdg",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.vdg.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.vdg",
+      "snippet": "vdg. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std, vdg.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std vdg"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.x",
+      "title": "x",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.x.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.x",
+      "snippet": "x. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.y",
+      "title": "y",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.y.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.y",
+      "snippet": "y. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.quantum_functional.z",
+      "title": "z",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.quantum_functional.z.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.quantum Functional.z",
+      "snippet": "z. Keywords: command, function, gate, guppylang, quantum_funct, qubit, sourc, std.",
+      "content": "command function gate guppylang quantum_funct qubit sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.reflection",
+      "title": "reflection",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.reflection.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.reflection",
+      "snippet": "reflection. Keywords: compil, function, reflect, time, util.",
+      "content": "compil function reflect time util"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.reflection.callable",
+      "title": "callable",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.reflection.callable.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.reflection.callable",
+      "snippet": "callable. Keywords: callabl, guppylang, reflect, sourc, std.",
+      "content": "callabl guppylang reflect sourc std"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.string",
+      "title": "string",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.string.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.string",
+      "snippet": "string. Keywords: class, string, the, type.",
+      "content": "class string the type"
+    },
+    {
+      "id": "nexus:api/generated/guppylang.std.string.str",
+      "title": "str",
+      "path": "https://docs.quantinuum.com/guppy/api/generated/guppylang.std.string.str.html",
+      "breadcrumb": "Nexus > Api > Generated > Guppylang.std.string.str",
+      "snippet": "str. Keywords: __new__, class, code, guppylang, immut, point, sequenc, sourc, static, std, str, string, unicod.",
+      "content": "__new__ class code guppylang immut point sequenc sourc static std str string unicod"
+    },
+    {
+      "id": "nexus:api/std",
+      "title": "Standard Library",
+      "path": "https://docs.quantinuum.com/guppy/api/std.html",
+      "breadcrumb": "Nexus > Api > Std",
+      "snippet": "Standard Library. Keywords: annot, ar, builtin, class, data, decor, defin, definit, distinguish, emul, from, function, guppi, guppylang, librari, like, modul, other.",
+      "content": "annot ar builtin class data decor defin definit distinguish emul from function guppi guppylang librari like modul other outer program provid python scope standard std struct structur the thi toolbox us welcom which within"
+    },
+    {
+      "id": "nexus:examples_index",
+      "title": "Examples Gallery",
+      "path": "https://docs.quantinuum.com/guppy/examples_index.html",
+      "breadcrumb": "Nexus > Examples Index",
+      "snippet": "Examples Gallery. Keywords: adapt, canon, circuit, debug, distil, estim, exampl, exit, galleri, gener, ghz, graph, guppi, load, number, option, panic, phase.",
+      "content": "adapt canon circuit debug distil estim exampl exit galleri gener ghz graph guppi load number option panic phase postselect prepar pytket qpe quantum qubit random repeat state state_result statement success swap test the type until"
+    },
+    {
+      "id": "nexus:faqs",
+      "title": "FAQs",
+      "path": "https://docs.quantinuum.com/guppy/faqs.html",
+      "breadcrumb": "Nexus > Faqs",
+      "snippet": "FAQs. Keywords: about, ahead, also, am, an, angl, anoth, ar, argument, arithmet, avail, avoid, big, box, can, circuit, classic, code.",
+      "content": "about ahead also am an angl anoth ar argument arithmet avail avoid big box can circuit classic code compact compil comptim construct correspond current def defin depend differ do doesn equival error evalu everyth exampl except execut explicit express faq find float found from function gate gener get guid guppi guppylang ha half hardwar have how hugr import integ issu it known languag let librari like llvm load loop lower make measur migrat mix modul more multipl none often op oper optyp outsid pi pi_2 pleas possibl primit program python pytket qsystem quantinuum quantum qubit rais realli repeat repositori result rotat rule rz section see selen set simul small some someth standard std subset synthesi synthesis take than the thi"
+    },
+    {
+      "id": "nexus:getting_started",
+      "title": "Getting Started",
+      "path": "https://docs.quantinuum.com/guppy/getting_started.html",
+      "breadcrumb": "Nexus > Getting Started",
+      "snippet": "Getting Started. Keywords: 00, 01, 10, 10000, 11, 12, 13, 14, 21, along, also, an, ani, annot, api, ar, as, as_dict.",
+      "content": "00 01 10 10000 11 12 13 14 21 along also an ani annot api ar as as_dict asarrai avail ax bar bar_label base bug builtin can chang check circuit classic code configur consum control correspond count cx dash decor def defin deliber design distribut do doe emul entri evalu exampl execut expect featur feel fig final first for found free frequenc from function galleri get github guppi guppylang have hood howev idx if implement import includ input instal intermedi invok involv issu label larger later len let line linux list look maco make match matplotlib measur method mid modul more must n_qubit none now np number numer numpi onc onli oper our outcom packag paramet pip plot plt possible_outcom"
+    },
+    {
+      "id": "nexus:guppylang/examples/adaptive-qpe",
+      "title": "Adaptive QPE",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/adaptive-qpe.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Adaptive Qpe",
+      "snippet": "Adaptive QPE. Keywords: 04526, 100, 12950, 2206, 2208, 24, 3679925580437398, 500, 5t, actual, adapt, adjust, alg, algorithm, alloc, although, amount, an.",
+      "content": "04526 100 12950 2206 2208 24 3679925580437398 500 5t actual adapt adjust alg algorithm alloc although amount an ancilla angl annot appli ar arxiv as_dict ask aux ax base basic begin below bin both builtin cannot case chang check circuit compil comptim constant control creat crz ctrl decreas def defin discard distribut do down download drawn dure each eigenst eigenvalu els emul emulatorresult entir entri especi estim evalu exampl execut expect express extract featur fig final fix float flow follow found frequenc from function gate gener global guarante guppi guppylang hamiltonian highest hist histogram hold howev illustr implement import includ initi integr involv ipynb iter i\u03c0ht ket larger mai main math matplotlib maximum mean measur mu multipleloc n_qubit need none"
+    },
+    {
+      "id": "nexus:guppylang/examples/canonical-qpe",
+      "title": "Canonical Quantum Phase estimation",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/canonical-qpe.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Canonical Qpe",
+      "snippet": "Canonical Quantum Phase estimation. Keywords: 0001, 11, 16, 1j, 500, abov, add, addit, adjust, algorithm, all, allow, also, altern, an, analys, ancilla, angl.",
+      "content": "0001 11 16 1j 500 abov add addit adjust algorithm all allow also altern an analys ancilla angl ani annot appear appli approach approxim ar arrai assert autorebas back background base basi begin being bit builtin can canon case ccx chemistri circ circl circuit clearli combin compil consid construct contain control control_index controlled_u controlled_u_circuit controlled_u_op correct correspond counter creat crz cx d_box decim def defin destruct diagon diagonalbox discard discard_arrai do download effect eigenphas eigenst eigenvalu emul encod end equat estim evalu exampl exchang execut exist exp expect explicitli factor fals fault final first fix four fourier frac frequent from function gate gener generalis get_circuit given greater guppi guppylang ha have here highli howev idealis if implement import in includ"
+    },
+    {
+      "id": "nexus:guppylang/examples/ghz_and_graph",
+      "title": "N-qubit GHZ and Graph state preparation",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/ghz_and_graph.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Ghz And Graph",
+      "snippet": "N-qubit GHZ and Graph state preparation. Keywords: 000, 000000, 001, 010, 011, 10, 100, 101, 11, 110, 111, 111111, 12, 13, 14, 15, 16, 49.",
+      "content": "000 000000 001 010 011 10 100 101 11 110 111 111111 12 13 14 15 16 49 51 achiev all alloc along an ani append appli arbitrari argument arrai avoid basi becaus being bitstr build build_ghz_prog build_ghz_stat build_graph_st builder builtin can check classic collect compil complet complete_graph comptim constant count counter counter_list cx cz declar def defin depend do download dynam edg emul emulatorresult entri error even everi exampl expect express fact first from function gener get_count ghz ghz_and_graph ghz_prog graph graph_prog guppi guppyfunctiondefinit guppylang have help host import in induc inject int ipynb item join just k3_graph k_3 know known len length let like list load main make measur measure_arrai memori mix n_qb n_qubit nat_var networkx node none"
+    },
+    {
+      "id": "nexus:guppylang/examples/postselect",
+      "title": "Postselection: exit and panic",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/postselect.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Postselect",
+      "snippet": "Postselection: exit and panic. Keywords: 1000, 1001, 11, 1234, 15, 16, 18, 1e, 224, 225, 226, 227, 228, 229, 23, 230, 231, 232.",
+      "content": "1000 1001 11 1234 15 16 18 1e 224 225 226 227 228 229 23 230 231 232 233 234 24 25 26 27 28 29 30 31 32 34 42 968 about act add after all all_result an ancilla ani app append arrai as basi bit ble001 bool bound builtin call can carri case cast cell check circuit circumst class code collated_count completed_shot contain correct could counter coupl current cx cx_pair data data_bit data_idx data_q data_qubit def defin depolar depolarizingerrormodel detect discard doc download dure earli emul emulatorerror emulatorinst emulatorresult encod end entri error error_model exampl except exit fail failing_shot fals fault file first flag follow for from ft ft_zero function gate gone guppi guppyfunctiondefinit guppylang ha hadamard have"
+    },
+    {
+      "id": "nexus:guppylang/examples/random_numbers",
+      "title": "Random Number Generation",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/random_numbers.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Random Numbers",
+      "snippet": "Random Number Generation. Keywords: 04, 100, 91919, 95, act, adjoint, ahead, all, along, also, alwai, amount, an, appli, ar, around, arrai, assert.",
+      "content": "04 100 91919 95 act adjoint ahead all along also alwai amount an appli ar around arrai assert at avoid barrier behaviour being benchmark benefit both bound builtin call can case check choos clifford collated_shot compil comptim current decid def defin determin determinist differ discard download each elif els emul ensur error exampl exclus expect experi explicitli express extend first float fly fresh from function gener get get_current_shot given guppi guppyfunctiondefinit guppylang ha have helper huge ident import in inclus index indic init_se initialis int integ ipynb it larg len let like linear look main main_def make mean measur method model n_qubit n_shot need no nois noiseless none notebook number object often oper option order our out outcom over pauli"
+    },
+    {
+      "id": "nexus:guppylang/examples/repeat-until-success",
+      "title": "Repeat Until Success",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/repeat-until-success.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Repeat Until Success",
+      "snippet": "Repeat Until Success. Keywords: 10, 100, 1000, 10000, 1074, 1311, 1c, 2i, 2iz, 2j, 49, 50, 50000, 545, 5842, 625, 6312334301224592, 6472491909385113.",
+      "content": "10 100 1000 10000 1074 1311 1c 2i 2iz 2j 49 50 50000 545 5842 625 6312334301224592 6472491909385113 6711409395973155 _ref _ru about accord achiev actual add add_gat after again aim all alloc allow an analysi analyt ancilla anoth anymor appli apply_z approxim ar arbitrari arctan arrai arxiv as_dict assum attempt autorebas averag avg avg_attempt ax bar basi begin better beyond bin block bool both break builtin can case ccx center check circ circuit color comment compar comparison compile_emul comptim concern configur construct consum continu contrari control correct correctli count creat cx data decompos decomposebox def describ detail differ discard discrep displai do doe download emploi emul emulatorinst end endless ensur equat exampl exp_with_shot expect experi experiment express fact fail failur"
+    },
+    {
+      "id": "nexus:guppylang/examples/state_results",
+      "title": "Debugging with <code class=\"docutils literal notranslate\"><span class=\"pre\">state_result</span></code> statements",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/state_results.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > State Results",
+      "snippet": "Debugging with <code class=\"docutils literal notranslate\"><span class=\"pre\">state_result</span></code> statements. Keywords: 00, 100, 11, 120, 42, 58, 7071, allclos, also, ani, appli, ar, argument, arrai, as, as_single_st, assert, awar.",
+      "content": "00 100 11 120 42 58 7071 allclos also ani appli ar argument arrai as as_single_st assert awar bear between both build builtin call can check chose compil consid control could creat current cx debug def default demonstr depend determin determinist dictionari differ discard discard_arrai do done download each either elif els emul entangl equal equival exampl expect extract extract_states_dict first flow follow for frac from function get get_single_st ghz ghz1 ghz2 ghz_altern ghz_state ghz_state_altern given guppi guppylang hardwar here hugr idealerrormodel if import in input intern ipynb it just keep ket later let like linewidth main make map measur middl mind n_qubit none note notebook now np number numpi one onli optimis order other our out output overal partial_state_dict"
+    },
+    {
+      "id": "nexus:guppylang/examples/swap_test",
+      "title": "The SWAP test and loading <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket</span></code> circuits",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/swap_test.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > Swap Test",
+      "snippet": "The SWAP test and loading <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket</span></code> circuits. Keywords: 001, 010, 011, 100, 101, 110, 111, 1414, 2000, 2p_0, 4139999999999999, 42857142857142866, 586, 91919, ab, act, add_gat, add_q_regist.",
+      "content": "001 010 011 100 101 110 111 1414 2000 2p_0 4139999999999999 42857142857142866 586 91919 ab act add_gat add_q_regist all allow alphabet amplitud an ancilla ancilla_reg append appli approxim ar argument arr0 arr1 arrai arrang articl as avoid background befor between big both build builtin calcul can case circuit classic compar compil compos comput conclus consid construct control correspond counter creat cswap cswap_lay cx decompos decomposebox def default defin demonstr differ discard discard_arrai distinct do download each empti emul emulatorresult epsilon error estim eval_squared_overlap exampl execut express fals final first firstli flag float follow for frac frequenc from function gate get give guppi guppylang ha have here how ident implement import in inner input instead interest invok ipynb just langl let"
+    },
+    {
+      "id": "nexus:guppylang/examples/t_factory",
+      "title": "T state distillation and the <code class=\"docutils literal notranslate\"><span class=\"pre\">Option</span></code> type",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/examples/t_factory.html",
+      "breadcrumb": "Nexus > Guppylang > Examples > T Factory",
+      "snippet": "T state distillation and the <code class=\"docutils literal notranslate\"><span class=\"pre\">Option</span></code> type. Keywords: 01863, 10, 12, 120, 12106, 1e, 2208, 2310, 2967, 5068j, 8094, ab, about, abov, absenc, algorithm, all, allclos.",
+      "content": "01863 10 12 120 12106 1e 2208 2310 2967 5068j 8094 ab about abov absenc algorithm all allclos allow also an ancilla angl ani approxim ar arcco argument arrai arxiv as attempt attempt_measur avail becaus befor begin bit bool borrow both build builtin can cannot case check circuit compil comptim concept consid consum contain copyabl correspond could creat cz debug decor def demonstr detail discard dist distil doesn download due easili either els emul enabl encod error exampl exceed exist expect fail failur fals figur first fix from function generalis give good gubit guppi guppylang have how howev http hugr idx implement import in includ index indic int invers ipynb is_som just lead leak left librari linear linewidth loop magic"
+    },
+    {
+      "id": "nexus:guppylang/guppylang/CHANGELOG",
+      "title": "Changelog",
+      "path": "https://docs.quantinuum.com/guppy/guppylang/guppylang/CHANGELOG.html",
+      "breadcrumb": "Nexus > Guppylang > Guppylang > Changelog",
+      "snippet": "Changelog. Keywords: 01, 02, 02b6ab0, 03, 03ccf3a, 04, 041c621, 05, 06, 060649b, 07, 07b9871, 08, 08c52c0, 08fbf47, 09, 090f920, 0a42097.",
+      "content": "01 02 02b6ab0 03 03ccf3a 04 041c621 05 06 060649b 07 07b9871 08 08c52c0 08fbf47 09 090f920 0a42097 0aded85 0b0b1af 0b156e9 0b2e652 0b8ea21 0e9097 0eafbd9 0f1d5db 0f6ceaa 10 1000 1001 1003 1005 1006 1015 1017 1024 1025 1026 1028 1031 1033 1037 1038 1039 1041 1043 1045 1048 1049 105 1051 1055 1057 1063 1064 1065 1067 1068 1075 1076 1079 1081 1083 1084 1086 1087 1094 1097 1099 11 1100 1105 1107 1108 1109 1110 1111 1112 1115 1116 1120 1121 1122 1126 1127 1128 1131 1133 1138 1142 1145 1146 1147 1148 1149 1151 1156 1157 1164 1165 1166 1170 1171 1172 117b68e 1183 1184 1199a14 12 1202 1225 1227 1230 1236 1237 1239 1240 1245 1257 1258"
+    },
+    {
+      "id": "nexus:index",
+      "title": "&lt;no title&gt;",
+      "path": "https://docs.quantinuum.com/guppy/",
+      "breadcrumb": "Nexus",
+      "snippet": "&lt;no title&gt;. Keywords: api, changelog, exampl, faq, from, galleri, get, github, guid, guppi, guppylang, languag, migrat, pytket, start.",
+      "content": "api changelog exampl faq from galleri get github guid guppi guppylang languag migrat pytket start"
+    },
+    {
+      "id": "nexus:language_guide/comptime",
+      "title": "Comptime",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/comptime.html",
+      "breadcrumb": "Nexus > Language Guide > Comptime",
+      "snippet": "Comptime. Keywords: 000, 10, 11, 12, 13, 17, 18, 19, 20, 25, 42, abl, abov, accept, access, actual, after, ahead.",
+      "content": "000 10 11 12 13 17 18 19 20 25 42 abl abov accept access actual after ahead alia alias all alloc allow along alreadi also an angl ani annot anoth anyth appli apply_edg apply_g approach ar arbitrari argument arithmet arrai array_mismatch as assert assign avail bad bar becaus befor below besid between bool borrow branch build builtin call can cannot case cell certain chapter check circuit class classic code coher come commonli compat compil compile_funct comprehens comptim comput concept concret condit conjunct consid construct context control copyabl correct correspond cost could creat cx cz data decor deep def defin delai describ detail devic differ discard distinguish divid divide_by_zero divis do doe doesn don doubl drop droppabl due dynam dynamic_branch"
+    },
+    {
+      "id": "nexus:language_guide/control_flow",
+      "title": "Control flow",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/control_flow.html",
+      "breadcrumb": "Nexus > Language Guide > Control Flow",
+      "snippet": "Control flow. Keywords: abov, addit, advanc, all, also, an, ar, arrai, avail, befor, both, break, builtin, can, check, circuit, classic, compil.",
+      "content": "abov addit advanc all also an ar arrai avail befor both break builtin can check circuit classic compil comptim condit construct continu control could current cx def detail do earli elif els enabl end entangl error evalu exampl execut exit expect explan fals featur find flow follow from function further gener guidanc guppi guppylang here hybrid import in ket len loop major make manner match measur mid more nat_var next none one outcome_messag own panic particularli postselect proceed program provid put python quantum qubit rang recurs relev repeat_until_success_it repeat_until_success_rec return rewrit section see shot signal simplifi so someth state statement std still str support sure termin the thi through time togeth true two unexpect us usual we when where which"
+    },
+    {
+      "id": "nexus:language_guide/data_types/arrays",
+      "title": "Arrays",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/data_types/arrays.html",
+      "breadcrumb": "Nexus > Language Guide > Data Types > Arrays",
+      "snippet": "Arrays. Keywords: 10, 11, 12, 13, 15, 16, 17, 20, 27, 31, 419, 95, 96, access, affin, after, all, alreadi.",
+      "content": "10 11 12 13 15 16 17 20 27 31 419 95 96 access affin after all alreadi also although an ani annot apply_f ar arr arr1 arr2 arr3 arrai as assign avoid background been being borrow both bound builtin can cannot canon chang check checker choic collect come compil comprehens comput condit consid constructor consum contain copi copied_arr copyabl creat current data deal def depend design determin dimension directli discard discard_arrai distinguish divisor do doe done due element entri error especi estim exampl explicit explicitli factori fail filter_squares_by_divisor first fix follow for from function gener get_arrai get_array_of_arrai get_first_four_squar get_first_n_squar ghz give graph guppi guppylang ha handi hasn help here how if implic implicitli import in index indic individu infer"
+    },
+    {
+      "id": "nexus:language_guide/data_types/structs",
+      "title": "Structs",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/data_types/structs.html",
+      "breadcrumb": "Nexus > Language Guide > Data Types > Structs",
+      "snippet": "Structs. Keywords: __eq__, __init__, abbrevi, abov, access, act, affin, allow, also, an, anoth, anticommut, ar, arrai, array_eq, as, associ, avoid.",
+      "content": "__eq__ __init__ abbrevi abov access act affin allow also an anoth anticommut ar arrai array_eq as associ avoid becaus between bitwis bool boolean both builtin but can cannot check class code commut commutes_with compar compil complex compris conform consid consum contain copi current custom data decor def defin determin differ discard discuss do drop droppabl due either element equal error evalu even exampl fail fals far field first follow for from function gener given group guppi guppylang ha hard have help helper how if ii illustr immut implicitli import in index indic initi instanc instead introduct its itself just keyword later leak leak_q length let like linear locat logic make mean measur method must nat_var neglect neq non none note"
+    },
+    {
+      "id": "nexus:language_guide/data_types/tuples",
+      "title": "Tuples",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/data_types/tuples.html",
+      "breadcrumb": "Nexus > Language Guide > Data Types > Tuples",
+      "snippet": "Tuples. Keywords: 01, 17, 18, 20, 94, abov, access, align, all, allow, also, an, annot, appropri, ar, arrai, as, assign.",
+      "content": "01 17 18 20 94 abov access align all allow also an annot appropri ar arrai as assign basic bear behav behavior bound builtin by can cannot check collect comma compil consist copi correct creat def design differ do doesn due either element error exampl expect express extract fail final first fix float follow former foundat from function get get_str get_string2 give gone guppi guppylang happen have head here howev i1 i2 immut import in index initi insid instanc instead int integ invalid item kei keyword know label last length let liter make make_tupl make_tuple2 mean method mind mostli motiv must my_tupl new note number object onc one onli oper our paramet pass possibl previou problem properti python q1 q2"
+    },
+    {
+      "id": "nexus:language_guide/data_types/types_index",
+      "title": "Data types",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/data_types/types_index.html",
+      "breadcrumb": "Nexus > Language Guide > Data Types > Types Index",
+      "snippet": "Data types. Keywords: arrai, data, struct, tupl, type.",
+      "content": "arrai data struct tupl type"
+    },
+    {
+      "id": "nexus:language_guide/functions",
+      "title": "Functions",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/functions.html",
+      "breadcrumb": "Nexus > Language Guide > Functions",
+      "snippet": "Functions. Keywords: 100, 16, 42, a_funct, abc, abil, about, accept, an, ani, annot, anoth, appli, applic, apply_h, apply_h_to_someth, ar, argument.",
+      "content": "100 16 42 a_funct abc abil about accept an ani annot anoth appli applic apply_h apply_h_to_someth ar argument around bind bool boolean built callabl can check circuit class closur collect compil comput conceptu cover creat decompos decor def defin departur differ directli discuss dispatch doesn due easier entrypoint error exampl except execut expect fail featur first for form from full function function_is_a_valu fundament gener got guppi guppylang have hello here higher ill implement import in instanc int integ introduct is_even known languag larger librari like list mean measur mismatch misuse_my_funct model modern most much multipl must my_funct my_function_composit my_hugr_program my_subroutin name none normal note one oper order other other_q our overload packag partial pass pleas plus_stat present previou program properti"
+    },
+    {
+      "id": "nexus:language_guide/language_guide_index",
+      "title": "Guppy Language Guide",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/language_guide_index.html",
+      "breadcrumb": "Nexus > Language Guide > Language Guide Index",
+      "snippet": "Guppy Language Guide. Keywords: algorithm, also, avail, becom, between, brand, check, compil, comptim, contain, content, control, data, differ, exampl, expand, explan, featur.",
+      "content": "algorithm also avail becom between brand check compil comptim contain content control data differ exampl expand explan featur first flow function galleri get guid guppi if implement improv instal intend kei languag linear major model more new our out ownership program provid python quantum re showcas start static step the there thi type variou walkthrough welcom write you your"
+    },
+    {
+      "id": "nexus:language_guide/ownership",
+      "title": "Ownership and Linear Types",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/ownership.html",
+      "breadcrumb": "Nexus > Language Guide > Ownership",
+      "snippet": "Ownership and Linear Types. Keywords: 10, 11, about, abov, achiev, activ, ad, advantag, affin, after, again, all, alloc, allow, alreadi, also, altern, an.",
+      "content": "10 11 about abov achiev activ ad advantag affin after again all alloc allow alreadi also altern an ancilla ani annot anoth appli ar argument arrai as assign assum attempt automat avoid base basi been befor bell below block bodi bool borrow borrow_consum bug builtin but by c0 calcul call caller can cannot carol case caus certain channel chapter check classic clone closer commun compil compos comput concept concern consid constraint construct consum contain content contrast contribut convers copi copyabl correct correctli correspond could creat cx cy databas dealloc declar def default defin delet destroi destruct detect devic differ discard do doe doesn drop droppabl due dure each easili either els enabl enforc ensur entangl entropi error essenti everi exactli"
+    },
+    {
+      "id": "nexus:language_guide/python_differences",
+      "title": "Differences between Guppy and Python",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/python_differences.html",
+      "breadcrumb": "Nexus > Language Guide > Python Differences",
+      "snippet": "Differences between Guppy and Python. Keywords: 10, 11, 20, 64, 9_223_372_036_854_775_808, __init__, about, abov, access, ad, affect, after, afterward, again, all, alloc, allow, along.",
+      "content": "10 11 20 64 9_223_372_036_854_775_808 __init__ about abov access ad affect after afterward again all alloc allow along alreadi also an annot api append appli approach ar argument arithmet arrai array_exampl as assign automat behav behaviour belong better between big big_nat binari bit bool borrow both builtin by call can cannot case catch caught chapter check class code collect collector come common compil comprehens comptim condit consid constructor copi copyabl correspond cost could count cours creat custom data dataclass declar def default defin definit detail differ discuss distil divis division_check do document doe doesn don driven due dynam element emul enabl entri error exampl exceed except execut exit explain explicitli fail featur field fit fix float follow for free from"
+    },
+    {
+      "id": "nexus:language_guide/static",
+      "title": "Static compilation and typing",
+      "path": "https://docs.quantinuum.com/guppy/language_guide/static.html",
+      "breadcrumb": "Nexus > Language Guide > Static",
+      "snippet": "Static compilation and typing. Keywords: 11, 15, abl, about, achiev, actual, add, advantag, allow, also, an, analysi, ani, annot, anoth, appli, apply_ident, ar.",
+      "content": "11 15 abl about achiev actual add advantag allow also an analysi ani annot anoth appli apply_ident ar arbitrari argument arr1 arr2 arrai aspect automat bad_funct becaus befor below big binari bool builtin call can case catch check code come compar compil concret consid contain convert cx data decor def defin definit depend desir determin differ directli distinct done due each earlier either els enforc ensur error everyth exampl execut explicitli express fail fals familiar featur float foo for from function further gener guppi guppylang ha hardwar have help hint howev hugr ident ill implic implicitli import in infer inform input instanc instanti int interest intermedi introduct it just keep length level like linear look machin mai main make mean"
+    },
+    {
+      "id": "nexus:migration_guide",
+      "title": "Migrating to Guppy from pytket",
+      "path": "https://docs.quantinuum.com/guppy/migration_guide.html",
+      "breadcrumb": "Nexus > Migration Guide",
+      "snippet": "Migrating to Guppy from pytket. Keywords: 103, 104, 105, 106, 11, 111, 112, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124.",
+      "content": "103 104 105 106 11 111 112 114 115 116 117 118 119 120 121 122 123 124 125 126 128 133 134 135 136 139 140 142 2025 216 217 218 219 220 221 222 223 224 64 65 66 67 _build_dir _custom_arg _instanc _interfac _make_artifact _n_qubit _name _planner _progress_bar _save_plann _strict _util _verbos about abov acycl add_gat all alloc allow alreadi also an app append appli ar arg argument arrai artifact as assert attr august autorebas avail backend basic becom been befor below bitcod box build build_ctx build_dir builder built byte call can cannot ccx cell circuit circuit_func cl classic cny code come command compil compile_to_bitcod complex connect constraint construct contain continu control convers convert cover creat crz"
+    }
+  ]
+}

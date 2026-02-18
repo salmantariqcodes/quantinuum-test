@@ -1,0 +1,21 @@
+{
+  "targets": [
+    {
+      "subsite": "tket",
+      "repo_url": "https://github.com/Quantinuum/pytket-docs.git",
+      "repo_dirname": "pytket-docs",
+      "path_prefix": "https://docs.quantinuum.com/tket/user-guide",
+      "build_command": [
+        "./build-docs.sh"
+      ],
+      "searchindex_path": "docs/build/searchindex.js"
+    },
+    {
+      "subsite": "nexus",
+      "repo_url": "https://github.com/Quantinuum/guppy-docs.git",
+      "repo_dirname": "nexus-docs",
+      "path_prefix": "https://docs.quantinuum.com/guppy",
+      "source_dir": "sphinx"
+    }
+  ]
+}

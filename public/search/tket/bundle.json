@@ -1,0 +1,232 @@
+{
+  "schema_version": "2.0",
+  "subsite": "tket",
+  "generated_at": "2026-02-18T02:19:44.067773+00:00",
+  "source_repo": "https://github.com/Quantinuum/pytket-docs.git",
+  "documents": [
+    {
+      "id": "tket:examples/algorithms_and_protocols/ansatz_sequence_example",
+      "title": "Ansatz sequencing",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/ansatz_sequence_example.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Ansatz Sequence Example",
+      "snippet": "Ansatz sequencing. Keywords: 17, 19, 24, 32, _2, a_j, abl, abov, acquir, act, adjac, advanc, affect, algorithm, all, allow, along, alpha.",
+      "content": "17 19 24 32 _2 a_j abl abov acquir act adjac advanc affect algorithm all allow along alpha also altern although an ansatz ansatz_circuit ansatz_sequence_exampl ans\u00e4tz append appli approach ar arbitrari argument ariti around as autom basic best build can check choos chosen circbox circuit clifford cluster coeffici colour combin come command common commut commutingset compil contain convert copi could count coupl creat cx cxconfigtyp decompos decomposebox decomposit depend depth depth_by_typ descend describ dict dict1 dict2 dictat dictionari differ do done download dramat each els enabl encod exact exampl excit exist exponenti expr1 expr2 express featur find first form format fresh_symbol from full function gate gather gen_term_sequ gen_term_sequence_circuit gener get get_circuit get_command get_pauli get_phas give given graph graphcolourmethod greedi have"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/entanglement_swapping",
+      "title": "Iterated entanglement swapping",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/entanglement_swapping.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Entanglement Swapping",
+      "snippet": "Iterated entanglement swapping. Keywords: 00, 01, 025, 03, 05, 10, 11, 2000, 50, 5j, abl, about, activ, ad, add, add_c_regist, add_gat, add_q_regist.",
+      "content": "00 01 025 03 05 10 11 2000 50 5j abl about activ ad add add_c_regist add_gat add_q_regist add_quantum_error add_readout_error add_trac adopt aer aerbackend affect after algorithm alic all_op all_prob allow also an analysi ancilla ani append append_pauli_measur appli applic approach ar arang area around as asarrai assert assum attribut ava avail backend basi basic becaus becom bell bell_stat bell_test bella between beyond bit bob boolean build but calcul calibr can cannot care chang characteris characterist charli charlier check circ circuit claim classic close code combat compar compil complet complex comput concaten condit condition condition_bit condition_valu confid conj connect consider construct convent cope copi correct correspond count creg crippl crosstalk current cx data def defin definit demonstr densiti dep_err dep_err_r"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/expectation_value_example",
+      "title": "Expectation values",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/expectation_value_example.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Expectation Value Example",
+      "snippet": "Expectation values. Keywords: 00000002e00, 00000015e00, 00000086e00, 01, 02, 045302615503799284, 06, 08, 0970662681676282, 12062523483390425, 13489747e, 16592785033770352, 16868898170361213, 17141282644776884, 17441287612261608, 17996183e, 22343153690813597, 8000.",
+      "content": "00000002e00 00000015e00 00000086e00 01 02 045302615503799284 06 08 0970662681676282 12062523483390425 13489747e 16592785033770352 16868898170361213 17141282644776884 17441287612261608 17996183e 22343153690813597 8000 95442468e 99999826e 99999954e _2 a0 a1 a2 a3 a4 a5 a6 a7 abl adapt add_bit add_q_regist add_qubit adjust admiss advanc aerbackend aerstatebackend all allow alreadi also an ani ansatz append append_pauli_measur appli ar arg arg_valu ask assum backend backend_result backendresult bad base basi basic becaus being bit bit_readout bloat build built cach calcul call can cannot chang chemic chemistri circuit class classic code coeff collect combin command common compil compilationunit compiled_circuit compiled_st compiler_pass compos comput conform connect conserv consid constant constraint convert copi correspond count counter cover cx data decomposit def default default_compilation_pass defin definit demonstr depend deriv describ design detail detect"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/measurement_reduction_example",
+      "title": "Advanced expectation values and measurement reduction",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/measurement_reduction_example.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Measurement Reduction Example",
+      "snippet": "Advanced expectation values and measurement reduction. Keywords: 06942, 07859, 08067, 09772000000000003, 0j, 10000, 10211999999999999, 1907, 1908, _dict, _n, ab, about, access, ad, addit, advanc, aer.",
+      "content": "06942 07859 08067 09772000000000003 0j 10000 10211999999999999 1907 1908 _dict _n ab about access ad addit advanc aer aerbackend aerstatebackend agnost all allow alpha although an ani ar arbitrari around arxiv associ assum backend base basi been being bound calcul call can chang cheaper check choos circ circuit class clifford come commut commutingset comput condit constrain convert correct cost current cx decompos demonstr describ desir devic diagnost diagonalis differ do done download each entangl exact exampl expand expect expectation_value_exampl extens extra extrem far find first focuss follow for form format frac free from gate gener get get_compiled_circuit get_operator_expectation_valu give group ha have held here hold hood how howev http id_str import in includ incur individu inexact inform input instead intend"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/phase_estimation",
+      "title": "Quantum Phase Estimation",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/phase_estimation.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Phase Estimation",
+      "snippet": "Quantum Phase Estimation. Keywords: 0001, 0625, 1000, 11, 16, 16608, 1j, 2306, 25, abov, abstract, accord, action, ad, add, add_ax, add_gat, add_q_regist.",
+      "content": "0001 0625 1000 11 16 16608 1j 2306 25 abov abstract accord action ad add add_ax add_gat add_q_regist advanc aer aerbackend algorithm all allow alpha_j also altern alwai amplitud an ancilla anoth append appli applic approach approxim argument around arrai arxiv as assum awai ax back backend backendresult bar barchart base basi basis_st bayesian befor begin bit bitstr blog bool box build build_phase_estimation_circuit build_qft_circuit calcul can case chemistri circ circbox circl circuit circuit_nam click coeffici color color_list combin common complement complex compos comput condens conjugationbox consid construct control control_index control_qubit controlled_u_g correct could count counts_dict creat cu1 d_box dagger dark_background dark_mod decompos decomposebox decomposit def defin demonstr desir destruct determin diagon diagonalbox diatom differ difficult discret displai do don download"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/pytket-qujax-classification",
+      "title": "Binary classification using <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket-qujax</span></code>",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/pytket-qujax-classification.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Pytket Qujax Classification",
+      "snippet": "Binary classification using <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket-qujax</span></code>. Keywords: 0x16ac8bfd0, 0x280c35b50, 0x284a77910, 10, 100, 1000, 1e, 25, 25950647, 75, 999, ab, add_barri, al, all_prob, alongsid, alpha, also.",
+      "content": "0x16ac8bfd0 0x280c35b50 0x284a77910 10 100 1000 1e 25 25950647 75 999 ab add_barri al all_prob alongsid alpha also an angl angles_to_st apologi approxim ar arang arrai axi b_k batch becom begin between bias binari bitstr bivari calcul can cannot circle_linsp circuit classif classifi classification_funct clearli cmap co coincid collect contour contourf coordin cost cz data dataset def defin depth descend descent devic displai distanc doc donut donut_prob download e_ each easili ell encod end equat et evalu even everi exactli exampl expect extens first first_qubit_prob for frac1n from full function gener give given good grad gradient grasp ha ham here hungri if import in_ax inner_rad input insid instead ipynb iter its jax jit jnp just keep label lambda larg layer"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/pytket-qujax_heisenberg_vqe",
+      "title": "VQE example with <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket-qujax</span></code>",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/pytket-qujax_heisenberg_vqe.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Pytket Qujax Heisenberg Vqe",
+      "snippet": "VQE example with <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket-qujax</span></code>. Keywords: 01, 250, ab, abov, absolut, act, add_barri, aforement, algorithm, all, alreadi, also, an, and, ani, appli, ar, arang.",
+      "content": "01 250 ab abov absolut act add_barri aforement algorithm all alreadi also an and ani appli ar arang argument around arrai as automat awar ax_ix_j bar barrier be begin better bit bitstr but by by_ky_l cach call can check circuit coeffici compil consid constant convent converg correctli correspond cost cost_and_grad cost_grad cost_val creat current cz cz_mz_n def default defin demonstr depth descent describ design differ directli displai doc download each encod end enough ensur equat evalu even everi exact exampl execut expect expected_v expens extens faster find first flatten float fortun free from function futur gate gate_seq_seq gener get get_circuit get_statetensor_to_expectation_func give good grad gradient ground ha hamiltonian hamiltonian_g hamiltonian_qubit_ind have heisenberg here howev if implement import in indic info"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/pytket-qujax_qaoa",
+      "title": "Symbolic circuits with <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket-qujax</span></code>",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/pytket-qujax_qaoa.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Pytket Qujax Qaoa",
+      "snippet": "Symbolic circuits with <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket-qujax</span></code>. Keywords: 01, 123, 13, 150, about, achiev, ad, add_barri, al, algorithm, all, alpha_, also, altern, an, and, angl, ansatz.",
+      "content": "01 123 13 150 about achiev ad add_barri al algorithm all alpha_ also altern an and angl ansatz append approxim ar as avoid basi befor begin beta beta_1 beta_d between block both build can case cdot check circuit cnot coef coeffici compil consid consist constant construct contain control convert correct correspond cost cost_and_grad cost_grad cost_val could cx def defin depend depth descent dictionari differ displai doc document download each end equal equat et execut expect expens express extens farhi fast final find first follow for form found from function gamma gamma_1 gamma_d gate gener get get_statetensor_to_expectation_func given goal gradient h_b h_p ha hadamard hamiltonian hamiltonian_g hamiltonian_qubit_ind how howev ij import in index indic info init_param initi interact introduc invok ipynb"
+    },
+    {
+      "id": "tket:examples/algorithms_and_protocols/ucc_vqe",
+      "title": "VQE with UCC ansatz",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/algorithms_and_protocols/ucc_vqe.html",
+      "breadcrumb": "Tket > Examples > Algorithms And Protocols > Ucc Vqe",
+      "snippet": "VQE with UCC ansatz. Keywords: 00006068e00, 01, 02, 03, 04, 04544288414432624, 05, 12005143072546047, 12585591e, 16549431486978672, 16821198673715723, 16988452027940318, 16988452027940323, 1739537877649417, 19551357e, 1e, 21886306781219608, 2188630678121961.",
+      "content": "00006068e00 01 02 03 04 04544288414432624 05 12005143072546047 12585591e 16549431486978672 16821198673715723 16988452027940318 16988452027940323 1739537877649417 19551357e 1e 21886306781219608 2188630678121961 25 31158201e 4000 42964799e 4e 53283285e 58367544e 63447157e 64514836e 70556961456 75a 79002933e 8153001706270075 99963988e abl about access accuraci achiev act actual ad add add_c_regist add_excit add_gat add_operator_term aerbackend after against algorithm all almost alreadi also alwai amount an analysi angl ani ansatz ans\u00e4tz append appli applic approach aqua ar arbitrari arg_valu assum at avail backend barren basi basic befor benefici best bodi bond both bottom build built but calcul call can cannot caus chang characteris circ circuit circumst class classic clifford cluster code coeff collect combin come commut commutingset compar compil compiled_circ complet comput configur connect construct continu converg convert copi correct"
+    },
+    {
+      "id": "tket:examples/backends/backends_example",
+      "title": "TKET <code class=\"docutils literal notranslate\"><span class=\"pre\">Backend</span></code> tutorial",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/backends/backends_example.html",
+      "breadcrumb": "Tket > Examples > Backends > Backends Example",
+      "snippet": "TKET <code class=\"docutils literal notranslate\"><span class=\"pre\">Backend</span></code> tutorial. Keywords: 01, 10, 100, 20, about, abov, accept, access, account, achiev, act, actual, adapt, add, add_readout_error, admiss, aer, aer_b.",
+      "content": "01 10 100 20 about abov accept access account achiev act actual adapt add add_readout_error admiss aer aer_b aer_state_b aer_unitary_b aerbackend aerstatebackend aerunitarybackend after agnost algorithm all allow alreadi also altern amount an ani anoth append appropri aqtbackend ar argument arrai as assum attempt automat avail awai backend backend_result backendresult backends_exampl basi basic basisord batch be becaus been bell below better between big bit bitwis block both braketbackend built cach calcul call can chanc chang check chose circ circ2 circuit circuit_statu circuitstatu class classic close code coeff collat com compat compil compiled_circ complet compos compress comput condit connect consist constraint construct constructor consult consum control conveni convent convert core correct correctli correspond could count creat credenti current cx def default"
+    },
+    {
+      "id": "tket:examples/backends/comparing_simulators",
+      "title": "Comparison of the simulators available through TKET",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/backends/comparing_simulators.html",
+      "breadcrumb": "Tket > Examples > Backends > Comparing Simulators",
+      "snippet": "Comparison of the simulators available through TKET. Keywords: 04, 2000, 5000, 5555, abl, access, accord, across, add_c_regist, add_q_regist, add_quantum_error, aer, aerbackend, aerstatebackend, aerunitarybackend, alic, all, allow.",
+      "content": "04 2000 5000 5555 abl access accord across add_c_regist add_q_regist add_quantum_error aer aerbackend aerstatebackend aerunitarybackend alic all allow also altern an ani anoth apart ar around arrai ask assum automat avail backend basi basic befor bell benefit best between bob both build but calcul can capabl captur ccx check circuit combin common compar comparing_simul comparison competit compil complet comput condit condition_bit condition_valu connect constraint construct correct count cpu credenti cuda custom cx data defin demonstr densiti dep_err depend depolarizing_error describ devic differ do docker document doe download each eas easi effect encompass ensur entir equival especi etc evalu even everi examin exampl execut exp expect explor extend extens extern extrem faith familiar fast faster featur final fine finish first flexibl"
+    },
+    {
+      "id": "tket:examples/backends/creating_backends",
+      "title": "How to create your own <code class=\"docutils literal notranslate\"><span class=\"pre\">Backend</span></code> using <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket</span></code>",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/backends/creating_backends.html",
+      "breadcrumb": "Tket > Examples > Backends > Creating Backends",
+      "snippet": "How to create your own <code class=\"docutils literal notranslate\"><span class=\"pre\">Backend</span></code> using <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket</span></code>. Keywords: 00, 00000000e, 00j, 01, 01j, 0b110, 10, 11022302e, 16j, 17, 1j, 1qb, 2000, 32667268e, 35, 4j, 5i, 8j.",
+      "content": "00 00000000e 00j 01 01j 0b110 10 11022302e 16j 17 1j 1qb 2000 32667268e 35 4j 5i 8j __init__ _backend_info _cach _check_all_circuit _persistent_handl _qstate _qubit _result_id_typ _resultidtupl _supports_count _supports_shot _supports_st ab abl about abov abstract accept account actual ad adapt add add_gat add_phas add_unitary1qbox addition adjust advanc advantag after algorithm all all_shot allclos allow alongsid also amount an and angl ani anyth api appear append appli apply_pauli_rot appropri approx ar arbitrari architectur arg argument around arrai asarrai ascend assert associ asynchron attribut avail backend backend_info backendinfo backendresult base basepass basi basic basisord becom been befor behind being bell below benefit between beyond bin binari bit bit_list bitstr block bo bool both box bring build built by c1 c_bit cach calcul"
+    },
+    {
+      "id": "tket:examples/backends/qiskit_integration",
+      "title": "Integrating <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket</span></code> into Qiskit software",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/backends/qiskit_integration.html",
+      "breadcrumb": "Tket > Examples > Backends > Qiskit Integration",
+      "snippet": "Integrating <code class=\"docutils literal notranslate\"><span class=\"pre\">pytket</span></code> into Qiskit software. Keywords: 01128010425623538, 052373245772859, 18093119978423156, 39793742484318045, 50, 8192, account, accuraci, achiev, ad, adapt, addit, advantag, again, aggress, algorithm, all, allow.",
+      "content": "01128010425623538 052373245772859 18093119978423156 39793742484318045 50 8192 account accuraci achiev ad adapt addit advantag again aggress algorithm all allow alreadi also an ani anoth ansatz answer appli approxim ar assum attempt b_emu backend backendestim basic build built can case characterist chosen circuit class code codebas commun compil complet complex comput compute_eigenvalu compute_minimum_eigenvalu connect constraint construct converg could credenti def default default_compilation_pass develop devic differ directli doc download each efficientsu2 eigensolv eigenvalu enabl energi ensur entangl entir estim exact exact_result exampl experi extens familiar featur fewer find first focu follow for from from_list full function get given greater ground h2_op ha hardwar have here hydrogen ibm ibm_kyiv ibmq ibmq_belem ibmqemulatorbackend idea ii import improv in increas inform input instanc instead integr interfac"
+    },
+    {
+      "id": "tket:examples/circuit_compilation/compilation_example",
+      "title": "Compilation passes",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_compilation/compilation_example.html",
+      "breadcrumb": "Tket > Examples > Circuit Compilation > Compilation Example",
+      "snippet": "Compilation passes. Keywords: 0x7f619d248ed0, 25, 40, 53, 75, _aerbasebackend, abov, add, add_bit, aer, aerbackend, afterward, against, all, also, an, ani, anoth.",
+      "content": "0x7f619d248ed0 25 40 53 75 _aerbasebackend abov add add_bit aer aerbackend afterward against all also an ani anoth appli ar arc architectur arg associ assum assur audit avail backend barrier basic befor belong between bit boolean bound bridg built by call can cancel capabl ccx certain check check_all_pred circ circ1 circ2 circuit class classic clean clear cnx cnz coaxial combin commut commutethroughmulti compil compilation_exampl compilationunit complex condit condition_bit condition_valu connect connectivitypred constitu constraint construct constructor contain control convert cost count creat crx cry crz cswap csx cu cu1 cu3 custom_pass cx cy cz decompos decomposemultiqubitscx decomposeswapstocx decreas def default default_compilation_pass defaultmappingpass defin describ desir directli displai document download each ecr effect elementari equival error everi exampl except execut explicitli expos"
+    },
+    {
+      "id": "tket:examples/circuit_compilation/contextual_optimisation",
+      "title": "Contextual optimisation",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_compilation/contextual_optimisation.html",
+      "breadcrumb": "Tket > Examples > Circuit Compilation > Contextual Optimisation",
+      "snippet": "Contextual optimisation. Keywords: 10, 20, about, account, actual, aerbackend, algorithm, allow, altern, an, and, angl, ansatz, appli, ar, assumpt, automat, avail.",
+      "content": "10 20 about account actual aerbackend algorithm allow altern an and angl ansatz appli ar assumpt automat avail backend backendresult been begin c0 c1 can case circ circuit classic combinatori commut concept consist contextu contextual_optimis count counter cx def detail diagon displai download end examin exampl extens final first from gate get get_compiled_circuit get_count get_result ha hamiltonian have here how illustr import in introduct ipynb layer let make manual measur measure_al method more n_gates_of_typ n_layer n_qubit n_shot none notebook number one optim optimis optyp our pair pass perform post postprocess ppcirc prepare_circuit present print process process_circuit proport pytket qiskit random random_sparse_ansatz randrang rang render_circuit_jupyt requir return rng_seed run ry save second see seed shave shot show smallish solv some specifi"
+    },
+    {
+      "id": "tket:examples/circuit_compilation/mapping_example",
+      "title": "Qubit mapping and routing",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_compilation/mapping_example.html",
+      "breadcrumb": "Tket > Examples > Circuit Compilation > Mapping Example",
+      "snippet": "Qubit mapping and routing. Keywords: 05, 08091, 10, 10611, 1902, 2003, 2x2x2, 333, aa, aaslabellingmethod, aasrouteroutingmethod, ab, abil, about, abov, accept, accommod, achiev.",
+      "content": "05 08091 10 10611 1902 2003 2x2x2 333 aa aaslabellingmethod aasrouteroutingmethod ab abil about abov accept accommod achiev act action activ ad add add_phasepolybox add_qubit addit addition adjac adjacent_nodes_0 adjacent_nodes_1 advanc advantag affect after aid aim all alreadi also altern alternative_cube_architectur alwai amongst an angl ani anyon anyth approach ar arbitrari arch architectur area argument ariti arrai arxiv as assign assum at automat avail avoid awai awar back basic becaus been befor being benchmark besid best better between blueprint bool both bottleneck boundari box bridg by call can case chang check choos circ circ_first_partit circ_second_partit circuit circumst clariti class closer code codebas com combin come command common commonli compar compil complet compris comput concern confirm conform connect connecting_nod consid constraint"
+    },
+    {
+      "id": "tket:examples/circuit_compilation/symbolics_example",
+      "title": "Symbolic compilation",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_compilation/symbolics_example.html",
+      "breadcrumb": "Tket > Examples > Circuit Compilation > Symbolics Example",
+      "snippet": "Symbolic compilation. Keywords: 75, _x, a1, a_1, ad, after, afterward, algorithm, allow, alreadi, an, appli, appropri, ar, argument, ask, becaus, been.",
+      "content": "75 _x a1 a_1 ad after afterward algorithm allow alreadi an appli appropri ar argument ask becaus been befor begin below benefici call can capabl chang chosen circ circuit class classic combin compil complex consist constant construct contain copi correspond coupl cx desir detail dictionari differ displai do doubl download each elsewher equival exampl exercis express for form fresh_symbol from function further gadget gate gener go ha had half handl have how hybrid ibm ident if import in instal instanti ipynb it just kei knowledg ladder larg let like make mani mathemat method more motiv name natur need new note notebook now number onli oper optimis optimisephasegadget origin our paramet particularli perform phase pi pip possibl prefer print pytket quantum"
+    },
+    {
+      "id": "tket:examples/circuit_construction/circuit_analysis_example",
+      "title": "Circuit analysis",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_construction/circuit_analysis_example.html",
+      "breadcrumb": "Tket > Examples > Circuit Construction > Circuit Analysis Example",
+      "snippet": "Circuit analysis. Keywords: acycl, add_gat, addit, all, allow, also, although, an, analysi, ani, ar, arg, avail, basic, becaus, below, bit, built.",
+      "content": "acycl add_gat addit all allow also although an analysi ani ar arg avail basic becaus below bit built can cannot cell circuit circuit_analysis_exampl cirq class classic clear cmd cmd0 command compil compris condit connect contain convert copi count creat cu1 cx dag defin depth depth_by_typ diagram diagrammat differ direct displai document download each easili either end entri exampl exit explicit export extens featur file for form from gate gener get_command get_dag get_nam get_qubit_graph give graph ha imag implicit import individu instal instanc intern introduc ipynb it its jupyt larger last latex layout librari list ll mai make method modul n_qubit name need normal note notebook notic number object off one op op0 open oper optyp order other output overal own"
+    },
+    {
+      "id": "tket:examples/circuit_construction/circuit_generation_example",
+      "title": "Circuit generation",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_construction/circuit_generation_example.html",
+      "breadcrumb": "Tket > Examples > Circuit Construction > Circuit Generation Example",
+      "snippet": "Circuit generation. Keywords: 108518, 18545, 1j, 21947, 244835, 25, 3496, 34973, 354596, 361961, 36619, 387157, 666667, 745298, 75, 85376, 949197, 95683.",
+      "content": "108518 18545 1j 21947 244835 25 3496 34973 354596 361961 36619 387157 666667 745298 75 85376 949197 95683 984475 about abov accept accordingli ad add add_c_regist add_custom_g add_expbox add_gat add_q_regist add_qubit add_unitary1qbox add_unitary2qbox address advanc all allow alpha also an ani anoth append appli ar arbitrari arg argument asarrai ascii assign automat avail axi been befor being beta between bit both box boxed_circuit boxycirc brief bring built but c1 c2 calcul can cancel case cbox cdot circ circbox circuit circuit_from_qasm circuit_from_quipp circuit_generation_exampl circuit_to_qasm classic click cmd combin command compat compil complex compos composit condit condition_bit condition_valu construct contain control convent convers convert copi correspond creat creg crz current custom customgatedef cx cy cz decompos decomposebox default defin delta delta_reg depend"
+    },
+    {
+      "id": "tket:examples/circuit_construction/conditional_gate_example",
+      "title": "Conditional gates",
+      "path": "https://docs.quantinuum.com/tket/user-guide/examples/circuit_construction/conditional_gate_example.html",
+      "breadcrumb": "Tket > Examples > Circuit Construction > Conditional Gate Example",
+      "snippet": "Conditional gates. Keywords: 0x0, 1024, 207, 817, abil, abl, about, access, ad, add_bit, add_c_regist, add_gat, add_q_regist, add_qubit, aerbackend, again, against, alic.",
+      "content": "0x0 1024 207 817 abil abl about access ad add_bit add_c_regist add_gat add_q_regist add_qubit aerbackend again against alic all allow also altern alwai an ancilla ani appli ar arg ask assum backend being bell between binari bit bob boolean box can check checked_x circ circ2 circ3 circbox circuit classic code comp_pass compil compiled_circ condit condition condition_bit condition_valu conditional_gate_exampl contain conveni convert correct count counter cr creat creg crucial cumbersom current cx data decompos decomposebox delai demand depend detect determin devic displai download dure eas either enabl end equal error especi essenti everi exact exampl extens facil fail featur follow for form fortun from function futur gate gateset gener get get_compiled_circuit get_count global greatli hard hardwar henc high howev ident if"
+    },
+    {
+      "id": "tket:index",
+      "title": "Getting Started",
+      "path": "https://docs.quantinuum.com/tket/user-guide/",
+      "breadcrumb": "Tket",
+      "snippet": "Getting Started. Keywords: 490, 534, abov, ad, add_barri, advanc, aerbackend, aerstatebackend, aerunitarybackend, agnost, agnostic, algorithm, all, also, altern, an, analys, analysi.",
+      "content": "490 534 abov ad add_barri advanc aerbackend aerstatebackend aerunitarybackend agnost agnostic algorithm all also altern an analys analysi ani ansatz ar architectur assert avail awar backend barrier base basic batch binari box braket broad build built calcul can case ccx chang circuit circuit_from_qasm cirq cite class classic classif classifi code combin command comparison compil compos composit condit connect consider construct contextu control convent convers correspond cost counter creat custom cx decompos default defin descend design detect devic diagram differ directli displai draw eigenst embed entangl estim evalu evolut exact exampl expect export extens extract file final flow for forestbackend foreststatebackend format fourier from function further gate gateset gener get get_count ghz ghz_circ gradient graph guidanc hadamard hamiltonian hardwar have highli"
+    },
+    {
+      "id": "tket:manual/manual_assertion",
+      "title": "Assertion",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_assertion.html",
+      "breadcrumb": "Tket > Manual > Manual Assertion",
+      "snippet": "Assertion. Keywords: 03, 100, 12855, 15, 188, 1911, 2010, 2020, 2x2, 4x4, 5j, 83, 8x8, 95, 98, accur, adapt, add.",
+      "content": "03 100 12855 15 188 1911 2010 2020 2x2 4x4 5j 83 8x8 95 98 accur adapt add add_assert add_qubit addit aerbackend all along also an ancilla append appli approach ar arbitrari aris arrai arxiv assert associ automat awar backend backendresult base basi be becom bell bell_projector bug cambridg can case certainti check chuang circ circuit classicalregist clear co code compil compiled_circ comput conclus confid construct contain contrari control correct current cx debug decomposebox defect defin demonstr detect determin devic dict draw each eigenspac eigenvalu ensur era error exampl experiment exploit extens fact fail failur fall first follow for former from from_backend gate gener get_backend get_compiled_circuit get_debug_info get_result gushu ha hand have help henc hgate how howev ibmq ibmq_manila if"
+    },
+    {
+      "id": "tket:manual/manual_backend",
+      "title": "Running on Backends",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_backend.html",
+      "breadcrumb": "Tket > Manual > Manual Backend",
+      "snippet": "Running on Backends. Keywords: 0015000000000000013j, 002400000000000002j, 010999999999999899, 013000000000000012, 016999999999999904, 02300000000000002, 0j, 10, 1000, 1013, 1024, 104, 109, 119, 121, 124, 126, 12820.",
+      "content": "0015000000000000013j 002400000000000002j 010999999999999899 013000000000000012 016999999999999904 02300000000000002 0j 10 1000 1013 1024 104 109 119 121 124 126 12820 130 134 135 137 1569 1j 20 2000 20000000000000068 2001 2005 202 2020 2047999999999999 2087999999999999 229 25 26799999999999996 27 32101976 388 3i 3j 400 422 431 4935 5065 54 5e8f3dcbbb7d8500119cfbf6 60 63003676 70711 70711j 74 771 798 85 94 987 abil abl about abstract accept access accommod accordingli account accuraci achiev across act actual ad adapt add add_gat addit adjac admiss adopt advanc advantag advis aerbackend aerstatebackend aerunitarybackend after again against agnost agnostic aim algorithm all all_complet allow alreadi also altern alwai amazon amount amplifi amplificationproblem an analysi ani anoth api appear append appli applic appropri approxim ar architectur argu argument around"
+    },
+    {
+      "id": "tket:manual/manual_circuit",
+      "title": "Circuit Construction",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_circuit.html",
+      "breadcrumb": "Tket > Manual > Manual Circuit",
+      "snippet": "Circuit Construction. Keywords: 00, 000, 001, 0010, 010, 022316, 05, 052328, 052329, 06052, 10, 100, 11, 110, 1100, 110000, 111, 125.",
+      "content": "00 000 001 0010 010 022316 05 052328 052329 06052 10 100 11 110 1100 110000 111 125 13 14 1476 1489 15 18446744073709551615 1d 1j 1qb 20 2004 2005 2012 2014 2020 25 2d 2qb 33 333 3pi 3qb 46 577 61 63 64 70 707 7071 70710678 71 75 86 875 94 a_reg aaronson abc_circuit abil abl about abov abstract abstractli accept access accomplish accord achiev across act action activ actual acycl ad add add_barri add_bit add_c_copybit add_c_copyreg add_c_regist add_c_setbit add_c_setreg add_circbox_regwis add_circbox_with_regmap add_circuit add_clexpr_from_logicexp add_custom_g add_gat add_q_regist add_qubit add_unitary1qbox add_unitary2qbox addit addition adjac adjust advanc aerbackend affect after agre aid algebra algorithm algorithm_circ all allow almost along alpha alreadi also alwai ami amplitud an analys anc ancilla"
+    },
+    {
+      "id": "tket:manual/manual_compiler",
+      "title": "Compilation",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_compiler.html",
+      "breadcrumb": "Tket > Manual > Manual Compiler",
+      "snippet": "Compilation. Keywords: 03, 04, 08, 0j, 10, 1041, 107, 10719, 11, 115, 12, 125, 13, 14, 16, 169, 17, 1729.",
+      "content": "03 04 08 0j 10 1041 107 10719 11 115 12 125 13 14 16 169 17 1729 18 19 2000 2047 22 24 25 2547 289 2qb 34 35 37 4000 42 425 48 488 493 503 533 54 56808 576 63 69 74 75 81 81281 83 84 88883 89 92 94 96 abil abl about abov abstract accept accord achiev across act action actual ad adapt add add_gat addit address adjac advanc aerbackend aerstatebackend after again algebra algorithm all alloc allow allow_class allow_swap almost alon alreadi also altern alwai amen an analog ancilla angl ani annot anoth anyth api append appli applic appropri approxim ar arbitrari arbitrarili architectur aren argument around as aspect assert assign assist assum"
+    },
+    {
+      "id": "tket:manual/manual_intro",
+      "title": "What is tket?",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_intro.html",
+      "breadcrumb": "Tket > Manual > Manual Intro",
+      "snippet": "What is tket?. Keywords: 10, 2018, 2019, 505, 510, 574, 7779, 79, abil, abl, abstract, academ, account, accur, accuraci, achiev, activ, actual.",
+      "content": "10 2018 2019 505 510 574 7779 79 abil abl abstract academ account accur accuraci achiev activ actual ad adapt add addit address adjust advanc against agnost agnostic aid aka algorithm all alloc allow alreadi also an ani ansatz apach api applic appreci appropri ar arbitrari architectur around art artifici arut arya assist asymptot attent automat avail awai babbush backend bacon bardin barend barrier basic becaus befor behind being benchmark best better between beyond biswa board boixo brandao break broad buell bug build built burkett calculu can capabl case chang channel characteris characterist check choic circuit cirq cite class classic click cluster code codesign collabor collect com commun compat competit compil compon comprehens comput conform connect consid consider constant constrain"
+    },
+    {
+      "id": "tket:manual/manual_noise",
+      "title": "Noise and the Quantum Circuit Model",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_noise.html",
+      "breadcrumb": "Tket > Manual > Manual Noise",
+      "snippet": "Noise and the Quantum Circuit Model. Keywords: 00013411930305754117, 00014610243862697218, 00015814094160059136, 0002186159622502225, 0002839221599849252, 00036435993708370417, 0004732035999748754, 005878370581920145, 006651110438047753, 011286042232693166, 01175674116384029, 013204918088769169, 013302220876095505, 022572084465386333, 026409836177538337, 034, 05, 052325.",
+      "content": "00013411930305754117 00014610243862697218 00015814094160059136 0002186159622502225 0002839221599849252 00036435993708370417 0004732035999748754 005878370581920145 006651110438047753 011286042232693166 01175674116384029 013204918088769169 013302220876095505 022572084465386333 026409836177538337 034 05 052325 100 1000 12096 12800 16384 19 1911 200 2015 2016 2019 203 208 212 215 219 22 228 240 25 253 256 261 27 32 37 413 421 45 466 480 489 50 520 55 58 5951 6022 6095 6107 6188 6194 6253 6277 6298 6310 6360 6368 6385 6415 6440 6490 800 81 85 94 95 abov access accru accumul achiev across action add_gat add_quantum_error add_readout_error addit addition adjac advantag advers aer aerbackend after aid aim all all_edge_gate_error all_node_gate_error alon also altern an angl ani appear append appli appropri ar architectur arxiv as assign associ assum assumpt at attribut autorebas avail"
+    },
+    {
+      "id": "tket:manual/manual_zx",
+      "title": "ZX Diagrams",
+      "path": "https://docs.quantinuum.com/tket/user-guide/manual/manual_zx.html",
+      "breadcrumb": "Tket > Manual > Manual Zx",
+      "snippet": "ZX Diagrams. Keywords: 0259, 03178, 0625j, 10, 11, 12, 13, 13966, 14, 15, 1509, 16, 17, 18, 19, 1902, 20, 2012.",
+      "content": "0259 03178 0625j 10 11 12 13 13966 14 15 1509 16 17 18 19 1902 20 2012 2020 2021 21 22 23 25 36 451 54 5j 7071 73 abil abl about abov abstract accept access accident accord account achiev across act ad add add_vertex add_wir add_zxbox addit adj_wir adjac adjoint admit advanc advic advis affect after afterward again aim al algebra algorithm align all allow along alongsid alreadi also altogeth alwai an analys analysi ancilla angl ani annot anoth api appear append appli applic appropri ar arbitrari aren around arxiv as asid assert assist associ assum asymmetr attach attempt autom automat autorebas avail awai awar back backen backtrack base basi basic basic_wir bastard be becaus been befor being"
+    }
+  ]
+}

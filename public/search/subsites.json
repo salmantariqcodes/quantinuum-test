@@ -1,0 +1,12 @@
+{
+  "subsites": [
+    {
+      "id": "nexus",
+      "label": "Nexus"
+    },
+    {
+      "id": "tket",
+      "label": "TKET"
+    }
+  ]
+}
